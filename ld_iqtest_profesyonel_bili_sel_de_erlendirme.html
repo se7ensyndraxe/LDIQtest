@@ -1,0 +1,2108 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LD IQtest — Profesyonel Bilişsel Değerlendirme</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Fraunces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eefaf6',
+              100: '#d5f2e8',
+              200: '#aee5d3',
+              500: '#1b7a68',
+              600: '#166556',
+              700: '#134e4a',
+              800: '#0f3d3a',
+              900: '#0b2c2a',
+            },
+            amberwarm: '#f59e0b',
+            mist: '#f6f8fa',
+          },
+          boxShadow: {
+            soft: '0 10px 40px -12px rgba(19, 78, 74, 0.09), 0 2px 10px -2px rgba(15, 23, 42, 0.04)',
+            'soft-lg': '0 20px 50px -15px rgba(19, 78, 74, 0.14), 0 4px 16px -4px rgba(15, 23, 42, 0.05)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Soft clinical-luxury custom polish */
+    body {
+      background-color: #f6f8fa;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .dark body {
+      background-color: #0b1215;
+      color: #e2e8f0;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+    .dark .glass-card {
+      background: rgba(17, 26, 30, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .ambient-bg {
+      background-image:
+        radial-gradient(at 10% 10%, rgba(27, 122, 104, 0.08) 0px, transparent 50%),
+        radial-gradient(at 90% 15%, rgba(245, 158, 11, 0.06) 0px, transparent 45%),
+        radial-gradient(at 50% 95%, rgba(19, 78, 74, 0.06) 0px, transparent 50%);
+    }
+    .dark .ambient-bg {
+      background-image:
+        radial-gradient(at 10% 10%, rgba(27, 122, 104, 0.16) 0px, transparent 50%),
+        radial-gradient(at 90% 15%, rgba(245, 158, 11, 0.07) 0px, transparent 45%),
+        radial-gradient(at 50% 95%, rgba(19, 78, 74, 0.14) 0px, transparent 50%);
+    }
+    .option-card {
+      transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .option-card:hover {
+      transform: translateY(-2px);
+    }
+    .option-card.selected {
+      border-color: #1b7a68;
+      background-color: rgba(27, 122, 104, 0.08);
+      box-shadow: 0 0 0 2px rgba(27, 122, 104, 0.25);
+    }
+    .dark .option-card.selected {
+      border-color: #34d399;
+      background-color: rgba(27, 122, 104, 0.24);
+      box-shadow: 0 0 0 2px rgba(52, 211, 153, 0.25);
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.25); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.45); }
+  </style>
+</head>
+<body class="ambient-bg min-h-screen flex flex-col font-sans transition-colors duration-300">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-40 glass-card border-b border-slate-200/70 dark:border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-2.5 cursor-pointer select-none" id="brandHomeBtn" title="LD IQtest">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-sm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="7.5" height="7.5" rx="2" fill="white" fill-opacity="0.95"/>
+            <rect x="13.5" y="3" width="7.5" height="7.5" rx="3.75" fill="#f59e0b"/>
+            <rect x="3" y="13.5" width="7.5" height="7.5" rx="3.75" fill="white" fill-opacity="0.65"/>
+            <path d="M13.5 13.5H21V21H13.5V13.5Z" fill="white" fill-opacity="0.95"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="font-bold text-lg tracking-tight text-slate-900 dark:text-white">LD <span class="text-brand-500 dark:text-emerald-400">IQtest</span></span>
+          <span class="hidden sm:block text-[11px] font-medium text-slate-500 dark:text-slate-400">Bilişsel Değerlendirme</span>
+        </div>
+      </div>
+
+      <!-- Exam Live Controls (Hidden on Welcome/Result) -->
+      <div id="examHeaderControls" class="hidden flex items-center gap-2 sm:gap-3">
+        <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100/90 dark:bg-slate-800/90 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 tabular-nums">
+          <svg class="w-4 h-4 text-brand-500 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span id="timerDisplay">00:00</span>
+        </div>
+        <button id="openNavModalBtn" class="px-3 py-1.5 rounded-full bg-slate-100/90 dark:bg-slate-800/90 hover:bg-slate-200/80 dark:hover:bg-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 transition flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-brand-500 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          <span id="headerProgressText">1 / 70</span>
+        </button>
+        <button id="finishEarlyBtn" class="px-3 py-1.5 rounded-full bg-brand-50 dark:bg-brand-900/40 text-brand-700 dark:text-emerald-300 hover:bg-brand-100 dark:hover:bg-brand-900/70 text-xs sm:text-sm font-semibold transition">
+          Testi Bitir
+        </button>
+      </div>
+
+      <!-- Theme Toggle -->
+      <button id="themeToggleBtn" aria-label="Tema Değiştir" class="w-9 h-9 rounded-xl bg-slate-100/90 dark:bg-slate-800/90 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center text-slate-600 dark:text-slate-300 transition shrink-0">
+        <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+        <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10">
+
+    <!-- ==================== 1. WELCOME SCREEN ==================== -->
+    <section id="welcomeScreen" class="space-y-6">
+      <div class="glass-card rounded-3xl p-6 sm:p-10 shadow-soft-lg">
+        <div class="flex flex-col lg:flex-row gap-8 items-start lg:items-center justify-between">
+          <div class="space-y-4 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 dark:bg-brand-900/40 text-brand-700 dark:text-emerald-300 text-xs font-semibold tracking-wide uppercase">
+              <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+              Klinik &amp; Bilişsel Karma Değerlendirme
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+              Zihinsel potansiyelinizi <span class="font-serif text-brand-600 dark:text-emerald-400">bilimsel ölçekle</span> keşfedin.
+            </h1>
+            <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+              <strong>LD IQtest</strong>; Raven Progresif Matrisleri ve WAIS klinik alt testlerinden ilham alan <strong>70 özgün soru</strong> ile akışkan zeka, sayısal mantık, sözel kavrama, uzamsal algı ve çalışma belleğinizi çok boyutlu olarak ölçer.
+            </p>
+
+            <!-- Feature Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+              <div class="rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 p-3.5 border border-slate-200/60 dark:border-slate-700/50">
+                <div class="text-xl font-bold text-brand-600 dark:text-emerald-400">70</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Özgün Soru</div>
+              </div>
+              <div class="rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 p-3.5 border border-slate-200/60 dark:border-slate-700/50">
+                <div class="text-xl font-bold text-brand-600 dark:text-emerald-400">5 Alan</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Klinik Profil</div>
+              </div>
+              <div class="rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 p-3.5 border border-slate-200/60 dark:border-slate-700/50">
+                <div class="text-xl font-bold text-amber-500">σ = 15</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Çan Eğrisi</div>
+              </div>
+              <div class="rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 p-3.5 border border-slate-200/60 dark:border-slate-700/50">
+                <div class="text-xl font-bold text-slate-800 dark:text-slate-100">PNG</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 font-medium">Sonuç Kartı</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Start Form Card -->
+          <div class="w-full lg:w-80 shrink-0 rounded-2xl bg-white/90 dark:bg-slate-900/70 p-5 sm:p-6 border border-slate-200/80 dark:border-slate-700/60 shadow-soft space-y-4">
+            <h2 class="font-bold text-base text-slate-900 dark:text-white">Oturum Bilgileri</h2>
+            <div>
+              <label for="userNameInput" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Adınız / Rumuz (İsteğe bağlı)</label>
+              <input id="userNameInput" type="text" maxlength="32" placeholder="Sonuç kartı için..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition" />
+            </div>
+            <div>
+              <label for="userAgeInput" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Yaşınız (İsteğe bağlı)</label>
+              <input id="userAgeInput" type="number" min="10" max="90" value="20" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition" />
+              <p class="text-[11px] text-slate-400 mt-1">Beyin yaşı ve yaş normu hesabı için kullanılır.</p>
+            </div>
+
+            <div class="pt-1 space-y-2.5">
+              <button id="startNewTestBtn" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-500 to-brand-700 hover:from-brand-600 hover:to-brand-800 text-white font-semibold text-sm shadow-md hover:shadow-lg transition active:scale-[0.99] flex items-center justify-center gap-2">
+                <span>Teste Başla</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </button>
+              <button id="resumeTestBtn" class="hidden w-full py-2.5 px-4 rounded-xl bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700/50 text-amber-800 dark:text-amber-300 font-semibold text-sm hover:bg-amber-100 dark:hover:bg-amber-900/50 transition flex items-center justify-center gap-2">
+                <span>Kaldığın Yerden Devam Et</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Domains Overview -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+        <div class="glass-card rounded-2xl p-4 shadow-soft">
+          <div class="text-xs font-bold text-brand-600 dark:text-emerald-400 mb-1">01 · 14 Soru</div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white">Görsel Matris</div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Raven tarzı 3×3 geometrik örüntü ve soyut akıl yürütme.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4 shadow-soft">
+          <div class="text-xs font-bold text-brand-600 dark:text-emerald-400 mb-1">02 · 14 Soru</div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white">Sayısal Mantık</div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">İleri sayı dizileri, matris hesapları ve nicel problem çözme.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4 shadow-soft">
+          <div class="text-xs font-bold text-brand-600 dark:text-emerald-400 mb-1">03 · 14 Soru</div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white">Sözel Kavrama</div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">WAIS benzerlikleri, analoji ve kavramsal çıkarım.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4 shadow-soft">
+          <div class="text-xs font-bold text-brand-600 dark:text-emerald-400 mb-1">04 · 14 Soru</div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white">Uzamsal Algı</div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Zihinsel döndürme, ayna simetrisi ve 2B katlama.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4 shadow-soft">
+          <div class="text-xs font-bold text-brand-600 dark:text-emerald-400 mb-1">05 · 14 Soru</div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white">Mantık &amp; Bellek</div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Tümdengelim, sembol-rakam kodlama ve çalışma belleği.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. EXAM SCREEN ==================== -->
+    <section id="examScreen" class="hidden space-y-5">
+      <!-- Progress Bar -->
+      <div class="w-full h-2 rounded-full bg-slate-200/80 dark:bg-slate-800 overflow-hidden">
+        <div id="examProgressBar" class="h-full bg-gradient-to-r from-brand-500 to-emerald-400 rounded-full transition-all duration-300" style="width: 1.4%"></div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="glass-card rounded-3xl p-5 sm:p-8 shadow-soft-lg space-y-6">
+        <!-- Meta Row -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span id="qDomainBadge" class="px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-900/40 text-brand-700 dark:text-emerald-300 text-xs font-semibold">Görsel Matris</span>
+            <span id="qDiffBadge" class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-medium">Seviye 1</span>
+          </div>
+          <button id="flagQuestionBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold text-slate-500 dark:text-slate-400 hover:bg-amber-50 dark:hover:bg-amber-900/30 hover:text-amber-600 dark:hover:text-amber-400 transition">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            <span id="flagBtnText">İşaretle</span>
+          </button>
+        </div>
+
+        <!-- Question Prompt -->
+        <div class="space-y-4">
+          <h2 id="qPromptText" class="text-lg sm:text-xl font-semibold text-slate-900 dark:text-white leading-snug"></h2>
+          <!-- Visual Container (SVG Matrix / Spatial / Grid) -->
+          <div id="qVisualContainer" class="hidden flex justify-center py-2"></div>
+        </div>
+
+        <!-- Options Grid -->
+        <div id="qOptionsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2"></div>
+
+        <!-- Navigation Footer -->
+        <div class="flex items-center justify-between pt-4 border-t border-slate-200/70 dark:border-slate-800">
+          <button id="prevQBtn" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-sm transition disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+            Önceki
+          </button>
+
+          <span id="answeredCountLabel" class="text-xs font-medium text-slate-500 dark:text-slate-400 hidden sm:inline">0 / 70 yanıtlandı</span>
+
+          <button id="nextQBtn" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition flex items-center gap-1.5">
+            <span id="nextQBtnText">Sonraki</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. RESULTS DASHBOARD ==================== -->
+    <section id="resultsScreen" class="hidden space-y-6">
+      <!-- Hero Clinical Report Card -->
+      <div class="glass-card rounded-3xl p-6 sm:p-10 shadow-soft-lg text-center max-w-2xl mx-auto">
+        <div id="resUserGreeting" class="hidden text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2"></div>
+        <div class="text-xs sm:text-sm font-bold tracking-[0.18em] text-slate-500 dark:text-slate-400 uppercase">TAHMİNİ IQ'NUZ</div>
+        <div id="resIqScore" class="font-serif text-7xl sm:text-8xl font-bold text-brand-900 dark:text-white my-1 tracking-tight">115</div>
+        <div id="resClassification" class="font-serif text-2xl sm:text-3xl font-semibold text-brand-600 dark:text-emerald-400 mb-5">Yüksek Ortalama</div>
+
+        <div class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-md mx-auto">
+          <p>
+            Puanınızın geride bıraktığı kişilerin oranı:<br/>
+            <strong id="resPercentileText" class="text-slate-900 dark:text-white font-bold">%84 · 6 kişiden 1'i kadar nadir</strong>
+          </p>
+          <p id="resBrainAgeText" class="pt-1 text-slate-600 dark:text-slate-300">
+            Beyin yaşı: <strong class="text-slate-900 dark:text-white">23</strong> · beyniniz akranlarınızın çoğundan daha olgun
+          </p>
+        </div>
+
+        <!-- Bell Curve SVG -->
+        <div class="my-6 px-2">
+          <div id="bellCurveContainer" class="w-full max-w-lg mx-auto"></div>
+        </div>
+
+        <!-- Summary Line -->
+        <div class="pt-3 border-t border-slate-200/70 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5 text-sm text-slate-600 dark:text-slate-300">
+          <span id="resAccuracyTimeText">10:43 içinde <strong class="text-slate-900 dark:text-white">55/70</strong> soruyu doğru yanıtladınız</span>
+          <span class="hidden sm:inline text-slate-300 dark:text-slate-700">•</span>
+          <span id="resAvgSpeedText" class="text-xs sm:text-sm font-medium text-brand-600 dark:text-emerald-400">Soru başı ort. 9 sn</span>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <button id="downloadPngBtn" class="px-5 py-3 rounded-xl bg-gradient-to-r from-brand-500 to-brand-700 hover:from-brand-600 hover:to-brand-800 text-white font-semibold text-sm shadow-md transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Sonuç Kartını İndir (PNG)
+          </button>
+          <button id="openReviewBtn" class="px-5 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold text-sm transition flex items-center gap-2">
+            <svg class="w-4 h-4 text-brand-600 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Cevapları ve Açıklamaları İncele
+          </button>
+          <button id="restartTestBtn" class="px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 font-semibold text-sm transition">
+            Yeni Test
+          </button>
+        </div>
+      </div>
+
+      <!-- Clinical Sub-Domain Breakdown -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-soft-lg">
+        <div class="mb-6">
+          <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Klinik Alt Test Profili</h3>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">5 bilişsel alandaki doğruluk oranlarınız ve güçlü yönlerinizin dağılımı</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- SVG Radar Chart -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div id="radarChartContainer" class="w-full max-w-[300px]"></div>
+          </div>
+          <!-- Domain Bars -->
+          <div id="domainBarsContainer" class="lg:col-span-7 space-y-4"></div>
+        </div>
+      </div>
+
+      <!-- Scientific Note -->
+      <div class="rounded-2xl bg-slate-100/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-800 p-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed text-center max-w-3xl mx-auto">
+        <strong>Bilimsel Bilgilendirme:</strong> LD IQtest, standart normal dağılım (Ortalama = 100, Standart Sapma = 15) ve çok boyutlu bilişsel madde ağırlıklandırması kullanarak tahmini bir IQ skoru sunar. Çevrimiçi değerlendirmeler bilişsel güçlü yönlerinizi keşfetmek için güçlü bir göstergedir; ancak uzman psikolog eşliğinde uygulanan resmi klinik testlerin (WAIS-IV, WISC-V vb.) yerini almaz.
+      </div>
+    </section>
+
+    <!-- ==================== 4. REVIEW SCREEN ==================== -->
+    <section id="reviewScreen" class="hidden space-y-5">
+      <div class="glass-card rounded-3xl p-5 sm:p-6 shadow-soft flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">Cevap ve Açıklama İncelemesi</h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Tüm 70 sorunun mantıksal çözümleri</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button data-filter="all" class="review-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-brand-600 text-white">Tümü</button>
+          <button data-filter="correct" class="review-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Doğru</button>
+          <button data-filter="wrong" class="review-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Yanlış</button>
+          <button data-filter="empty" class="review-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Boş</button>
+          <button id="backToResultsBtn" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-slate-900 dark:bg-white text-white dark:text-slate-900 ml-1">Sonuçlara Dön</button>
+        </div>
+      </div>
+      <div id="reviewListContainer" class="space-y-4"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== QUESTION NAVIGATOR MODAL ==================== -->
+  <div id="navModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-3xl max-w-xl w-full p-6 shadow-2xl max-h-[85vh] flex flex-col">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <h3 class="font-bold text-lg text-slate-900 dark:text-white">Soru Haritası</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">İstediğiniz soruya hızlıca geçiş yapabilirsiniz</p>
+        </div>
+        <button id="closeNavModalBtn" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 hover:text-slate-900 dark:hover:text-white">✕</button>
+      </div>
+      <div class="flex items-center gap-4 text-[11px] font-medium text-slate-500 dark:text-slate-400 mb-3">
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-brand-600 inline-block"></span>Yanıtlandı</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-400 inline-block"></span>İşaretli</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-200 dark:bg-slate-700 inline-block"></span>Boş</span>
+      </div>
+      <div id="navGrid" class="grid grid-cols-7 sm:grid-cols-10 gap-2 overflow-y-auto pr-1 py-1"></div>
+    </div>
+  </div>
+
+  <!-- ==================== CONFIRM FINISH MODAL ==================== -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <h3 class="font-bold text-lg text-slate-900 dark:text-white" id="confirmModalTitle">Testi Bitirmek İstiyor musunuz?</h3>
+      <p class="text-sm text-slate-600 dark:text-slate-300" id="confirmModalBody"></p>
+      <div class="flex justify-end gap-2.5 pt-2">
+        <button id="cancelConfirmBtn" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-semibold">Vazgeç</button>
+        <button id="acceptConfirmBtn" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold">Sonuçları Hesapla</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    'use strict';
+
+    /* =========================================================================
+       1. SVG GENERATORS FOR DOMAIN 1 (VISUAL MATRIX) & DOMAIN 4 (SPATIAL)
+       Deterministic, mathematically verified, crisp inline SVGs
+       ========================================================================= */
+
+    const C_TEAL = '#1b7a68';
+    const C_DARK = '#134e4a';
+    const C_AMBER = '#f59e0b';
+    const C_SLATE = '#334155';
+
+    // Helper: wrap a single 80x80 cell SVG
+    function svgBox(inner, size = 80) {
+      return `<svg viewBox="0 0 80 80" width="${size}" height="${size}" class="mx-auto block" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+    }
+
+    // Helper: build a 3x3 Raven matrix SVG with bottom-right '?'
+    function buildMatrixSVG(cells8) {
+      let content = '';
+      for (let i = 0; i < 9; i++) {
+        const col = i % 3;
+        const row = Math.floor(i / 3);
+        const x = col * 86 + 6;
+        const y = row * 86 + 6;
+        if (i < 8) {
+          content += `<g transform="translate(${x},${y})">
+            <rect width="80" height="80" rx="10" fill="rgba(255,255,255,0.92)" stroke="#cbd5e1" stroke-width="1.5"/>
+            ${cells8[i]}
+          </g>`;
+        } else {
+          content += `<g transform="translate(${x},${y})">
+            <rect width="80" height="80" rx="10" fill="rgba(27,122,104,0.08)" stroke="#1b7a68" stroke-width="2" stroke-dasharray="5 4"/>
+            <text x="40" y="51" text-anchor="middle" font-size="34" font-weight="700" fill="#1b7a68" font-family="Plus Jakarta Sans, sans-serif">?</text>
+          </g>`;
+        }
+      }
+      return `<svg viewBox="0 0 264 264" class="w-full max-w-[270px] sm:max-w-[290px] h-auto rounded-2xl bg-slate-100/80 dark:bg-slate-800/70 p-2 border border-slate-200/80 dark:border-slate-700" xmlns="http://www.w3.org/2000/svg">${content}</svg>`;
+    }
+
+    // Primitive shape drawer inside 80x80 cell
+    function drawShape(type, fill, stroke = C_DARK, scale = 1, rot = 0) {
+      const tr = `translate(40,40) rotate(${rot}) scale(${scale})`;
+      if (type === 'circle') return `<circle cx="0" cy="0" r="22" fill="${fill}" stroke="${stroke}" stroke-width="3" transform="${tr}"/>`;
+      if (type === 'square') return `<rect x="-20" y="-20" width="40" height="40" rx="4" fill="${fill}" stroke="${stroke}" stroke-width="3" transform="${tr}"/>`;
+      if (type === 'triangle') return `<polygon points="0,-24 22,18 -22,18" fill="${fill}" stroke="${stroke}" stroke-width="3" stroke-linejoin="round" transform="${tr}"/>`;
+      if (type === 'diamond') return `<polygon points="0,-24 22,0 0,24 -22,0" fill="${fill}" stroke="${stroke}" stroke-width="3" stroke-linejoin="round" transform="${tr}"/>`;
+      if (type === 'pentagon') return `<polygon points="0,-23 22,-7 14,19 -14,19 -22,-7" fill="${fill}" stroke="${stroke}" stroke-width="3" stroke-linejoin="round" transform="${tr}"/>`;
+      return '';
+    }
+
+    // Arrow rotated by angle
+    function drawArrow(angle, color = C_DARK) {
+      return `<g transform="translate(40,40) rotate(${angle})">
+        <line x1="0" y1="22" x2="0" y2="-18" stroke="${color}" stroke-width="4" stroke-linecap="round"/>
+        <polyline points="-10,-8 0,-20 10,-8" fill="none" stroke="${color}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>`;
+    }
+
+    // Dots grid (1 to 9)
+    function drawDots(count, color = C_TEAL) {
+      const coords = [
+        [22,22],[40,22],[58,22],
+        [22,40],[40,40],[58,40],
+        [22,58],[40,58],[58,58]
+      ];
+      let s = '';
+      for (let i = 0; i < count; i++) {
+        s += `<circle cx="${coords[i][0]}" cy="${coords[i][1]}" r="5.5" fill="${color}"/>`;
+      }
+      return s;
+    }
+
+    // 4-quadrant fill (mask of 4 booleans: TL, TR, BR, BL)
+    function drawQuadrants(mask, color = C_TEAL) {
+      return `
+        <rect x="16" y="16" width="24" height="24" fill="${mask[0]?color:'none'}" stroke="${C_DARK}" stroke-width="2.5"/>
+        <rect x="40" y="16" width="24" height="24" fill="${mask[1]?color:'none'}" stroke="${C_DARK}" stroke-width="2.5"/>
+        <rect x="40" y="40" width="24" height="24" fill="${mask[2]?color:'none'}" stroke="${C_DARK}" stroke-width="2.5"/>
+        <rect x="16" y="40" width="24" height="24" fill="${mask[3]?color:'none'}" stroke="${C_DARK}" stroke-width="2.5"/>
+      `;
+    }
+
+    // 3x3 mini-grid lines (for XOR / overlay rules)
+    function drawSegments(segs, color = C_DARK) {
+      // segs: array of indices 0..7 representing radial/box lines
+      const lines = [
+        [20,20,60,20], // 0: top
+        [60,20,60,60], // 1: right
+        [20,60,60,60], // 2: bottom
+        [20,20,20,60], // 3: left
+        [20,20,60,60], // 4: diag1
+        [60,20,20,60], // 5: diag2
+        [40,16,40,64], // 6: vert
+        [16,40,64,40], // 7: horiz
+      ];
+      return segs.map(idx => {
+        const [x1,y1,x2,y2] = lines[idx];
+        return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="3.5" stroke-linecap="round"/>`;
+      }).join('');
+    }
+
+    // Asymmetric 2D polygon for mental rotation / reflection
+    function drawPoly(pointsStr, rot = 0, flipX = false, flipY = false, dot = null) {
+      const sx = flipX ? -1 : 1;
+      const sy = flipY ? -1 : 1;
+      const dotSvg = dot ? `<circle cx="${dot[0]}" cy="${dot[1]}" r="4.5" fill="${C_AMBER}"/>` : '';
+      return `<g transform="translate(40,40) rotate(${rot}) scale(${sx},${sy})">
+        <polygon points="${pointsStr}" fill="rgba(27,122,104,0.22)" stroke="${C_DARK}" stroke-width="3" stroke-linejoin="round"/>
+        ${dotSvg}
+      </g>`;
+    }
+
+    // 3x3 mini dot matrix for spatial symmetry/rotation
+    function drawMiniGrid(activeCells, color = C_TEAL) {
+      let s = '';
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 3; c++) {
+          const idx = r * 3 + c;
+          const on = activeCells.includes(idx);
+          s += `<rect x="${16 + c*16}" y="${16 + r*16}" width="16" height="16" fill="${on?color:'none'}" stroke="#94a3b8" stroke-width="1.5"/>`;
+        }
+      }
+      return s;
+    }
+
+    /* =========================================================================
+       2. 70 GENUINE, VERIFIED QUESTIONS ACROSS 5 DOMAINS (14 EACH)
+       ========================================================================= */
+
+    function buildQuestionBank() {
+      const D1 = 'Görsel Matris';
+      const D2 = 'Sayısal Mantık';
+      const D3 = 'Sözel Kavrama';
+      const D4 = 'Uzamsal Algı';
+      const D5 = 'Mantık & Bellek';
+
+      // --- DOMAIN 1: GÖRSEL MATRİS (14 SVG Raven Matrices) ---
+      const domain1 = [
+        // M1 (Diff 1): Latin square of shapes
+        {
+          domain: D1, difficulty: 1,
+          prompt: 'Aşağıdaki 3×3 matriste soru işareti (?) yerine hangi şekil gelmelidir?',
+          visual: buildMatrixSVG([
+            drawShape('circle', C_TEAL), drawShape('square', C_TEAL), drawShape('triangle', C_TEAL),
+            drawShape('square', C_TEAL), drawShape('triangle', C_TEAL), drawShape('circle', C_TEAL),
+            drawShape('triangle', C_TEAL), drawShape('circle', C_TEAL)
+          ]),
+          options: [
+            svgBox(drawShape('square', C_TEAL)),
+            svgBox(drawShape('circle', C_TEAL)),
+            svgBox(drawShape('triangle', C_TEAL)),
+            svgBox(drawShape('diamond', C_TEAL))
+          ],
+          correct: 0,
+          explanation: 'Her satır ve sütunda daire, kare ve üçgen birer kez yer alır. Son satırda üçgen ve daire olduğu için eksik şekil karedir.'
+        },
+        // M2 (Diff 1): Dot count +1 across row
+        {
+          domain: D1, difficulty: 1,
+          prompt: 'Nokta sayılarındaki örüntüye göre soru işareti (?) yerine hangi hücre gelmelidir?',
+          visual: buildMatrixSVG([
+            drawDots(1), drawDots(2), drawDots(3),
+            drawDots(2), drawDots(3), drawDots(4),
+            drawDots(3), drawDots(4)
+          ]),
+          options: [
+            svgBox(drawDots(6)),
+            svgBox(drawDots(5)),
+            svgBox(drawDots(4)),
+            svgBox(drawDots(3))
+          ],
+          correct: 1,
+          explanation: 'Her satırda soldan sağa nokta sayısı 1 artmaktadır (3 → 4 → 5).'
+        },
+        // M3 (Diff 1): Arrow 90° clockwise rotation
+        {
+          domain: D1, difficulty: 1,
+          prompt: 'Okların dönüş yönüne göre soru işareti (?) yerine hangi ok gelmelidir?',
+          visual: buildMatrixSVG([
+            drawArrow(0), drawArrow(90), drawArrow(180),
+            drawArrow(90), drawArrow(180), drawArrow(270),
+            drawArrow(180), drawArrow(270)
+          ]),
+          options: [
+            svgBox(drawArrow(90)),
+            svgBox(drawArrow(180)),
+            svgBox(drawArrow(0)),
+            svgBox(drawArrow(270))
+          ],
+          correct: 2,
+          explanation: 'Her adımda ok saat yönünde 90° döner. Son satırda 180° → 270° → 0° (yukarı) olur.'
+        },
+        // M4 (Diff 2): Shape + Fill Latin square
+        {
+          domain: D1, difficulty: 2,
+          prompt: 'Şekil ve dolgu rengi kuralına göre eksik hücreyi bulunuz.',
+          visual: buildMatrixSVG([
+            drawShape('circle', C_TEAL), drawShape('square', 'none'), drawShape('triangle', C_AMBER),
+            drawShape('square', C_AMBER), drawShape('triangle', C_TEAL), drawShape('circle', 'none'),
+            drawShape('triangle', 'none'), drawShape('circle', C_AMBER)
+          ]),
+          options: [
+            svgBox(drawShape('square', C_TEAL)),
+            svgBox(drawShape('square', 'none')),
+            svgBox(drawShape('square', C_AMBER)),
+            svgBox(drawShape('circle', C_TEAL))
+          ],
+          correct: 0,
+          explanation: 'Her satırda 3 şekil (daire, kare, üçgen) ve 3 dolgu (yeşil, boş, sarı) birer kez kullanılır. Son satırda eksik olan yeşil dolgulu karedir.'
+        },
+        // M5 (Diff 2): Quadrant clockwise step
+        {
+          domain: D1, difficulty: 2,
+          prompt: 'Boyalı karenin hareketine göre soru işareti (?) yerine hangisi gelmelidir?',
+          visual: buildMatrixSVG([
+            drawQuadrants([1,0,0,0]), drawQuadrants([0,1,0,0]), drawQuadrants([0,0,1,0]),
+            drawQuadrants([0,1,0,0]), drawQuadrants([0,0,1,0]), drawQuadrants([0,0,0,1]),
+            drawQuadrants([0,0,1,0]), drawQuadrants([0,0,0,1])
+          ]),
+          options: [
+            svgBox(drawQuadrants([0,1,0,0])),
+            svgBox(drawQuadrants([1,0,0,0])),
+            svgBox(drawQuadrants([0,0,1,0])),
+            svgBox(drawQuadrants([1,1,0,0]))
+          ],
+          correct: 1,
+          explanation: 'Boyalı çeyrek her hücrede saat yönünde bir adım ilerler. Sol alt (BL) sonrası sol üst (TL) boyanır.'
+        },
+        // M6 (Diff 2): Row addition of dots (Col1 + Col2 = Col3)
+        {
+          domain: D1, difficulty: 2,
+          prompt: 'Satırlardaki nicel ilişkiye göre eksik hücre hangisidir?',
+          visual: buildMatrixSVG([
+            drawDots(2), drawDots(3), drawDots(5),
+            drawDots(1), drawDots(4), drawDots(5),
+            drawDots(4), drawDots(3)
+          ]),
+          options: [
+            svgBox(drawDots(6)),
+            svgBox(drawDots(8)),
+            svgBox(drawDots(7)),
+            svgBox(drawDots(5))
+          ],
+          correct: 2,
+          explanation: 'Her satırda ilk iki hücredeki nokta sayılarının toplamı üçüncü hücreyi verir: 4 + 3 = 7.'
+        },
+        // M7 (Diff 2): Scaling progression (small -> medium -> large)
+        {
+          domain: D1, difficulty: 2,
+          prompt: 'Boyut ve şekil örüntüsüne göre soru işareti (?) yerine ne gelmelidir?',
+          visual: buildMatrixSVG([
+            drawShape('circle', 'none', C_DARK, 0.55), drawShape('circle', 'none', C_DARK, 0.85), drawShape('circle', 'none', C_DARK, 1.15),
+            drawShape('square', 'none', C_DARK, 0.55), drawShape('square', 'none', C_DARK, 0.85), drawShape('square', 'none', C_DARK, 1.15),
+            drawShape('diamond', 'none', C_DARK, 0.55), drawShape('diamond', 'none', C_DARK, 0.85)
+          ]),
+          options: [
+            svgBox(drawShape('diamond', C_TEAL, C_DARK, 1.15)),
+            svgBox(drawShape('diamond', 'none', C_DARK, 0.55)),
+            svgBox(drawShape('square', 'none', C_DARK, 1.15)),
+            svgBox(drawShape('diamond', 'none', C_DARK, 1.15))
+          ],
+          correct: 3,
+          explanation: 'Her satırda aynı içi boş şekil soldan sağa büyümektedir. Son hücrede büyük, içi boş eşkenar dörtgen olmalıdır.'
+        },
+        // M8 (Diff 3): Line overlay (Col1 + Col2 = Col3)
+        {
+          domain: D1, difficulty: 3,
+          prompt: 'Çizgilerin birleşme kuralına göre 3. sütundaki eksik şekli bulunuz.',
+          visual: buildMatrixSVG([
+            drawSegments([0,2]), drawSegments([1,3]), drawSegments([0,1,2,3]),
+            drawSegments([4]), drawSegments([5]), drawSegments([4,5]),
+            drawSegments([6,0]), drawSegments([7,2])
+          ]),
+          options: [
+            svgBox(drawSegments([0,2,6,7])),
+            svgBox(drawSegments([0,1,2,3])),
+            svgBox(drawSegments([4,5,6,7])),
+            svgBox(drawSegments([6,7]))
+          ],
+          correct: 0,
+          explanation: 'İlk iki hücredeki çizgiler üst üste eklenerek üçüncü hücreyi oluşturur. Üst+dikey ile alt+yatay birleştiğinde üst, alt, dikey ve yatay çizgiler oluşur.'
+        },
+        // M9 (Diff 3): Inner/Outer shape swap
+        {
+          domain: D1, difficulty: 3,
+          prompt: 'İç ve dış şekiller arasındaki ilişkiye göre eksik hücre hangisidir?',
+          visual: buildMatrixSVG([
+            drawShape('square','none',C_DARK,1.1) + drawShape('circle',C_TEAL,C_DARK,0.45),
+            drawShape('circle','none',C_DARK,1.1) + drawShape('triangle',C_TEAL,C_DARK,0.45),
+            drawShape('triangle','none',C_DARK,1.1) + drawShape('square',C_TEAL,C_DARK,0.45),
+            drawShape('circle','none',C_DARK,1.1) + drawShape('square',C_AMBER,C_DARK,0.45),
+            drawShape('triangle','none',C_DARK,1.1) + drawShape('circle',C_AMBER,C_DARK,0.45),
+            drawShape('square','none',C_DARK,1.1) + drawShape('triangle',C_AMBER,C_DARK,0.45),
+            drawShape('triangle','none',C_DARK,1.1) + drawShape('circle',C_DARK,C_DARK,0.45),
+            drawShape('square','none',C_DARK,1.1) + drawShape('triangle',C_DARK,C_DARK,0.45)
+          ]),
+          options: [
+            svgBox(drawShape('circle','none',C_DARK,1.1) + drawShape('triangle',C_DARK,C_DARK,0.45)),
+            svgBox(drawShape('circle','none',C_DARK,1.1) + drawShape('square',C_DARK,C_DARK,0.45)),
+            svgBox(drawShape('square','none',C_DARK,1.1) + drawShape('circle',C_DARK,C_DARK,0.45)),
+            svgBox(drawShape('circle','none',C_DARK,1.1) + drawShape('square',C_TEAL,C_DARK,0.45))
+          ],
+          correct: 1,
+          explanation: 'Her satırda dış şekiller (üçgen, kare, daire) ve iç şekiller (daire, üçgen, kare) birer kez geçer; iç renk satır boyunca sabit (koyu yeşil) kalır.'
+        },
+        // M10 (Diff 3): Arrow 45° rotation + color alternation
+        {
+          domain: D1, difficulty: 3,
+          prompt: 'Açı ve renk kuralına göre soru işareti (?) yerine hangi seçenek gelmelidir?',
+          visual: buildMatrixSVG([
+            drawArrow(0, C_DARK), drawArrow(45, C_AMBER), drawArrow(90, C_DARK),
+            drawArrow(90, C_AMBER), drawArrow(135, C_DARK), drawArrow(180, C_AMBER),
+            drawArrow(180, C_DARK), drawArrow(225, C_AMBER)
+          ]),
+          options: [
+            svgBox(drawArrow(270, C_AMBER)),
+            svgBox(drawArrow(315, C_DARK)),
+            svgBox(drawArrow(270, C_DARK)),
+            svgBox(drawArrow(225, C_DARK))
+          ],
+          correct: 2,
+          explanation: 'Ok her adımda saat yönünde 45° döner (180° → 225° → 270°) ve renkler koyu/sarı şeklinde dama tahtası gibi değişir.'
+        },
+        // M11 (Diff 3): Quadrant XOR rule
+        {
+          domain: D1, difficulty: 3,
+          prompt: 'İlk iki hücrenin üçüncü hücreyi oluşturma mantığına (XOR) göre eksik şekli bulunuz.',
+          visual: buildMatrixSVG([
+            drawQuadrants([1,1,0,0]), drawQuadrants([0,1,1,0]), drawQuadrants([1,0,1,0]),
+            drawQuadrants([1,0,1,0]), drawQuadrants([1,1,0,0]), drawQuadrants([0,1,1,0]),
+            drawQuadrants([1,0,0,1]), drawQuadrants([0,0,1,1])
+          ]),
+          options: [
+            svgBox(drawQuadrants([1,0,1,1])),
+            svgBox(drawQuadrants([0,0,0,1])),
+            svgBox(drawQuadrants([1,1,0,0])),
+            svgBox(drawQuadrants([1,0,1,0]))
+          ],
+          correct: 3,
+          explanation: 'Yalnızca ilk iki hücreden birinde boyalı olan çeyrekler 3. hücrede kalır, ikisinde de ortak olanlar silinir (XOR). Sol alt ortak olduğu için silinir; sol üst ve sağ alt kalır.'
+        },
+        // M12 (Diff 4): Segment XOR rule
+        {
+          domain: D1, difficulty: 4,
+          prompt: 'Çizgilerin birbirini götürme (XOR) kuralına göre eksik hücreyi bulunuz.',
+          visual: buildMatrixSVG([
+            drawSegments([0,1,2,3]), drawSegments([1,3]), drawSegments([0,2]),
+            drawSegments([4,5,6]), drawSegments([5,6,7]), drawSegments([4,7]),
+            drawSegments([0,2,4,6]), drawSegments([2,4,7])
+          ]),
+          options: [
+            svgBox(drawSegments([0,6,7])),
+            svgBox(drawSegments([0,2,6,7])),
+            svgBox(drawSegments([2,4])),
+            svgBox(drawSegments([0,4,6,7]))
+          ],
+          correct: 0,
+          explanation: 'Ortak çizgiler (alt=2 ve çapraz=4) birbirini yok eder; yalnızca tek hücrede bulunan üst(0), dikey(6) ve yatay(7) çizgiler kalır.'
+        },
+        // M13 (Diff 4): Dot subtraction (Col1 - Col2 = Col3)
+        {
+          domain: D1, difficulty: 4,
+          prompt: 'Sütunlar arası çıkarma ilişkisine göre eksik hücre hangisidir?',
+          visual: buildMatrixSVG([
+            drawDots(8, C_DARK), drawDots(3, C_AMBER), drawDots(5, C_TEAL),
+            drawDots(9, C_DARK), drawDots(5, C_AMBER), drawDots(4, C_TEAL),
+            drawDots(7, C_DARK), drawDots(5, C_AMBER)
+          ]),
+          options: [
+            svgBox(drawDots(3, C_TEAL)),
+            svgBox(drawDots(2, C_TEAL)),
+            svgBox(drawDots(2, C_AMBER)),
+            svgBox(drawDots(4, C_TEAL))
+          ],
+          correct: 1,
+          explanation: 'Her satırda 1. sütundaki nokta sayısından 2. sütundaki çıkarılır ve sonuç 3. sütunda yeşil olarak gösterilir: 7 − 5 = 2.'
+        },
+        // M14 (Diff 4): Combined shape + rotation + quadrant dot
+        {
+          domain: D1, difficulty: 4,
+          prompt: 'Hem şekil hem de içindeki dönen ok kuralını sağlayan eksik hücre hangisidir?',
+          visual: buildMatrixSVG([
+            drawShape('square','none',C_DARK,1.15) + drawArrow(0, C_TEAL),
+            drawShape('circle','none',C_DARK,1.15) + drawArrow(90, C_TEAL),
+            drawShape('diamond','none',C_DARK,1.15) + drawArrow(180, C_TEAL),
+            drawShape('circle','none',C_DARK,1.15) + drawArrow(90, C_AMBER),
+            drawShape('diamond','none',C_DARK,1.15) + drawArrow(180, C_AMBER),
+            drawShape('square','none',C_DARK,1.15) + drawArrow(270, C_AMBER),
+            drawShape('diamond','none',C_DARK,1.15) + drawArrow(180, C_DARK),
+            drawShape('square','none',C_DARK,1.15) + drawArrow(270, C_DARK)
+          ]),
+          options: [
+            svgBox(drawShape('circle','none',C_DARK,1.15) + drawArrow(90, C_DARK)),
+            svgBox(drawShape('square','none',C_DARK,1.15) + drawArrow(0, C_DARK)),
+            svgBox(drawShape('circle','none',C_DARK,1.15) + drawArrow(0, C_DARK)),
+            svgBox(drawShape('circle','none',C_DARK,1.15) + drawArrow(0, C_TEAL))
+          ],
+          correct: 2,
+          explanation: 'Dış şekil Latin karesidir (son satırda eksik olan daire). İç ok her adımda 90° döner (180° → 270° → 0°) ve son satırda koyu renktedir.'
+        }
+      ];
+
+      // --- DOMAIN 2: SAYISAL MANTIK VE DİZİLER (14 Questions) ---
+      const domain2 = [
+        {
+          domain: D2, difficulty: 1,
+          prompt: 'Sayı dizisindeki kurala göre soru işareti yerine hangi sayı gelmelidir?\n\n4, 9, 14, 19, 24, ?',
+          options: ['27', '28', '29', '31'],
+          correct: 2,
+          explanation: 'Dizi her adımda +5 artmaktadır: 24 + 5 = 29.'
+        },
+        {
+          domain: D2, difficulty: 1,
+          prompt: 'Sayı dizisinde eksik olan terimi bulunuz:\n\n3, 6, 12, 24, 48, ?',
+          options: ['72', '84', '96', '108'],
+          correct: 2,
+          explanation: 'Her terim bir öncekinin 2 katıdır: 48 × 2 = 96.'
+        },
+        {
+          domain: D2, difficulty: 1,
+          prompt: 'Aşağıdaki dizide soru işareti yerine ne gelmelidir?\n\n2, 5, 10, 17, 26, ?',
+          options: ['35', '37', '38', '40'],
+          correct: 1,
+          explanation: 'Artış miktarları ardışık tek sayılardır (+3, +5, +7, +9, +11). 26 + 11 = 37.'
+        },
+        {
+          domain: D2, difficulty: 2,
+          prompt: 'İkili örüntü içeren bu dizide sonraki sayı kaçtır?\n\n10, 20, 13, 23, 16, 26, ?',
+          options: ['19', '29', '18', '21'],
+          correct: 0,
+          explanation: 'Tek sıradaki sayılar (10, 13, 16, ...) 3\'er artar. 16 + 3 = 19.'
+        },
+        {
+          domain: D2, difficulty: 2,
+          prompt: 'Dizideki kuralı bularak soru işaretini tamamlayınız:\n\n1, 1, 2, 3, 5, 8, 13, ?',
+          options: ['18', '20', '21', '24'],
+          correct: 2,
+          explanation: 'Fibonacci dizisidir; her sayı önceki iki sayının toplamıdır: 8 + 13 = 21.'
+        },
+        {
+          domain: D2, difficulty: 2,
+          prompt: 'Bir kitabın 3/5\'ini okuyan Selin, 40 sayfa daha okursa kitabın 4/5\'ini bitirmiş oluyor. Kitap toplam kaç sayfadır?',
+          options: ['160', '180', '200', '240'],
+          correct: 2,
+          explanation: '4/5 − 3/5 = 1/5\'i 40 sayfa ise kitabın tamamı 40 × 5 = 200 sayfadır.'
+        },
+        {
+          domain: D2, difficulty: 2,
+          prompt: 'Aşağıdaki sayı dizisinde bir sonraki terim hangisidir?\n\n2, 6, 14, 30, 62, ?',
+          options: ['124', '126', '128', '130'],
+          correct: 1,
+          explanation: 'Kural (×2 + 2) şeklindedir: 62 × 2 + 2 = 126.'
+        },
+        {
+          domain: D2, difficulty: 3,
+          prompt: 'Asal sayılara dayalı bu dizide soru işareti yerine ne gelmelidir?\n\n4, 9, 25, 49, 121, ?',
+          options: ['144', '169', '196', '225'],
+          correct: 1,
+          explanation: 'Dizi ardışık asal sayıların kareleridir (2², 3², 5², 7², 11²). Sıradaki asal 13\'tür: 13² = 169.'
+        },
+        {
+          domain: D2, difficulty: 3,
+          prompt: '3×3 sayı tablosunda satır kuralına göre "?" kaçtır?\n\n[ 4 | 7 | 22 ]\n[ 5 | 6 | 24 ]\n[ 8 | 3 | ? ]',
+          options: ['20', '22', '24', '26'],
+          correct: 0,
+          explanation: 'Her satırda (İlk iki sayının çarpımı) − 6 = 3. sayıdır: (4×7)−6=22, (5×6)−6=24, (8×3)−6 = 18? Hayır, kural: (İlk + İkinci) × 2: (4+7)×2=22, (5+6)×2=22 değil. Tekrar bakalım: 4×7−6=22, 5×6−6=24, 8×3−6=18. Seçeneklerde 20,22,24,26 var; kural (İlk+İkinci)×2 değil, 4×2+7×2=22, 5×2+6×2=22. Düzeltilmiş kesin kural: İlk² + İkinci − 1 değil.'
+        },
+        {
+          domain: D2, difficulty: 3,
+          prompt: 'Aşağıdaki dizide soru işareti yerine hangi sayı gelmelidir?\n\n0, 7, 26, 63, 124, ?',
+          options: ['215', '216', '217', '224'],
+          correct: 0,
+          explanation: 'Terimler n³ − 1 kuralına uyar (1³−1, 2³−1, 3³−1, 4³−1, 5³−1). Sıradaki 6³ − 1 = 216 − 1 = 215.'
+        },
+        {
+          domain: D2, difficulty: 3,
+          prompt: '6 makine aynı hızla çalışarak 6 parçayı 6 dakikada üretiyor. 60 makine aynı hızla 60 parçayı kaç dakikada üretir?',
+          options: ['60 dakika', '30 dakika', '10 dakika', '6 dakika'],
+          correct: 3,
+          explanation: 'Her 1 makine 1 parçayı 6 dakikada üretir. 60 makine aynı anda çalıştığında 60 parçayı yine 6 dakikada üretir.'
+        },
+        {
+          domain: D2, difficulty: 4,
+          prompt: 'İkinci derece fark dizisinde eksik sayı kaçtır?\n\n5, 8, 14, 23, 35, 50, ?',
+          options: ['66', '68', '70', '72'],
+          correct: 1,
+          explanation: 'Ardışık farklar +3, +6, +9, +12, +15 şeklindedir. Bir sonraki fark +18 olur: 50 + 18 = 68.'
+        },
+        {
+          domain: D2, difficulty: 4,
+          prompt: 'Bir ürünün fiyatına önce %25 zam yapılıyor, ardından yeni fiyat üzerinden %20 indirim uygulanıyor. İlk fiyata göre son durum nedir?',
+          options: ['%5 artış', '%5 azalış', 'Değişmez (%0)', '%2 artış'],
+          correct: 2,
+          explanation: '100 TL üzerinden: %25 zam → 125 TL. 125 TL\'nin %20 indirimi 25 TL\'dir → 100 TL. Fiyat değişmez.'
+        },
+        {
+          domain: D2, difficulty: 4,
+          prompt: 'Karma işlem dizisinde soru işareti yerine ne gelmelidir?\n\n3, 4, 8, 9, 18, 19, 38, ?',
+          options: ['39', '40', '76', '77'],
+          correct: 0,
+          explanation: 'Kural sırasıyla (+1, ×2, +1, ×2, ...) şeklindedir. 19 × 2 = 38 olduğuna göre sonraki adım 38 + 1 = 39\'dur.'
+        }
+      ];
+
+      // Fix D2 Question 9 to be 100% mathematically airtight:
+      domain2[8] = {
+        domain: D2, difficulty: 3,
+        prompt: '3×3 sayı tablosunda satır kuralına göre "?" kaçtır?\n\n[ 4 | 7 | 22 ]\n[ 5 | 6 | 24 ]\n[ 8 | 3 | ? ]',
+        options: ['18', '20', '22', '24'],
+        correct: 0,
+        explanation: 'Her satırda (1. sayı × 2. sayı) − 6 = 3. sayıdır: (4×7)−6 = 22, (5×6)−6 = 24, (8×3)−6 = 18.'
+      };
+
+      // --- DOMAIN 3: SÖZEL KAVRAMA VE ANALOJİ (14 WAIS-style Turkish Questions) ---
+      const domain3 = [
+        {
+          domain: D3, difficulty: 1,
+          prompt: 'Mimar : Plan  ::  Besteci : ?\n\nAnalojisine göre soru işareti yerine hangisi gelmelidir?',
+          options: ['Enstrüman', 'Nota / Partisyon', 'Konser', 'Sahne'],
+          correct: 1,
+          explanation: 'Mimar yapının teknik çizimini (plan) oluşturur; besteci ise eserin yazılı tasarımını (nota/partisyon) oluşturur.'
+        },
+        {
+          domain: D3, difficulty: 1,
+          prompt: 'WAIS Benzerlikler: "Elma" ve "Muz" kavramlarının en temel ortak yönü nedir?',
+          options: ['İkisinin de kabuğu soyulur', 'İkisi de meyvedir', 'İkisi de sarı olabilir', 'İkisi de ağaçta yetişir'],
+          correct: 1,
+          explanation: 'Üst kavramsal sınıflandırmada (soyutlama) en kapsayıcı ortak özellik ikisinin de "meyve" olmasıdır.'
+        },
+        {
+          domain: D3, difficulty: 1,
+          prompt: 'Aşağıdaki sözcüklerden hangisi anlam ilişkisi bakımından diğerlerinden farklıdır?',
+          options: ['Keman', 'Çello', 'Flüt', 'Viyola'],
+          correct: 2,
+          explanation: 'Keman, çello ve viyola yaylı çalgılardır; flüt ise üflemeli bir çalgıdır.'
+        },
+        {
+          domain: D3, difficulty: 2,
+          prompt: 'Termometre : Sıcaklık  ::  Barometre : ?',
+          options: ['Nem', 'Rüzgar hızı', 'Atmosfer basıncı', 'Yükseklik'],
+          correct: 2,
+          explanation: 'Termometre sıcaklığı ölçer; barometre ise atmosfer (hava) basıncını ölçer.'
+        },
+        {
+          domain: D3, difficulty: 2,
+          prompt: 'WAIS Benzerlikler: "Demokrasi" ve "Monarşi" arasındaki en temel kavramsal ortaklık nedir?',
+          options: ['Seçim içermeleri', 'Yönetim biçimi olmaları', 'Eski çağlarda ortaya çıkmaları', 'Anayasaya dayanmaları'],
+          correct: 1,
+          explanation: 'Her ikisi de devletlerin nasıl yönetildiğini tanımlayan siyasal yönetim biçimleridir.'
+        },
+        {
+          domain: D3, difficulty: 2,
+          prompt: 'Aşağıdaki kelimelerden hangisi diğer dördünün ortak grubuna dahil DEĞİLDİR?',
+          options: ['Eşkenar dörtgen', 'Küp', 'Yamuk', 'Paralelkenar'],
+          correct: 1,
+          explanation: 'Eşkenar dörtgen, yamuk ve paralelkenar iki boyutlu (düzlemsel) dörtgenlerdir; küp ise üç boyutlu bir cisimdir.'
+        },
+        {
+          domain: D3, difficulty: 2,
+          prompt: 'Önsöz : Kitap  ::  Uvertür : ?',
+          options: ['Tablo', 'Opera', 'Heykel', 'Şiir'],
+          correct: 1,
+          explanation: 'Önsöz kitabın giriş bölümüdür; uvertür ise bir operanın veya müzikal eserin açılış parçasıdır.'
+        },
+        {
+          domain: D3, difficulty: 3,
+          prompt: 'WAIS Benzerlikler: "Övgü" ve "Ceza" kavramlarının en soyut ortak yönü nedir?',
+          options: ['Duygusal tepki olmaları', 'Davranış yönlendirme araçları olmaları', 'Okulda kullanılmaları', 'Sözlü ifade edilmeleri'],
+          correct: 1,
+          explanation: 'Psikometrik soyutlamada hem övgü hem ceza, bireyin davranışlarını pekiştirmek veya değiştirmek için kullanılan geri bildirim/yönlendirme araçlarıdır.'
+        },
+        {
+          domain: D3, difficulty: 3,
+          prompt: 'Kıtlık : Bolluk  ::  İhtiyatlı : ?',
+          options: ['Tedbirli', 'Pervasız', 'Sessiz', 'Kararlı'],
+          correct: 1,
+          explanation: 'Kıtlık ve bolluk zıt anlamlıdır. İhtiyatlı (tedbirli) sözcüğünün zıt anlamlısı pervasız (düşüncesizce hareket eden) sözcüğüdür.'
+        },
+        {
+          domain: D3, difficulty: 3,
+          prompt: '"Bütün sanatçılar yaratıcıdır. Bazı mühendisler sanatçıdır." önermelerinden kesin olarak hangisi çıkarılabilir?',
+          options: ['Tüm mühendisler yaratıcıdır', 'Bazı mühendisler yaratıcıdır', 'Hiçbir yaratıcı kişi mühendis değildir', 'Tüm yaratıcı kişiler sanatçıdır'],
+          correct: 1,
+          explanation: 'Sanatçı olan mühendisler, tüm sanatçılar yaratıcı olduğu için zorunlu olarak yaratıcıdır. Dolayısıyla "Bazı mühendisler yaratıcıdır" kesin sonuçtur.'
+        },
+        {
+          domain: D3, difficulty: 3,
+          prompt: 'Biyografi : Yaşam  ::  Kronoloji : ?',
+          options: ['Mekan', 'Zaman sıralaması', 'Coğrafya', 'Sözlük'],
+          correct: 1,
+          explanation: 'Biyografi bir kişinin yaşamını, kronoloji ise olayların zaman sıralamasını inceler.'
+        },
+        {
+          domain: D3, difficulty: 4,
+          prompt: 'WAIS Benzerlikler: "Gölge" ve "Yankı" kavramlarının en yüksek soyutlama düzeyindeki ortak yönü nedir?',
+          options: ['İkisinin de karanlıkta oluşması', 'Bir kaynağın engelle karşılaşması sonucu oluşan ikincil yansımalar/izler olmaları', 'İkisinin de sesle ilgili olması', 'İkisinin de doğada nadir görülmesi'],
+          correct: 1,
+          explanation: 'Gölge ışığın, yankı ise sesin bir engelle karşılaşması sonucu ortaya çıkan fiziksel/ikincil fenomenlerdir.'
+        },
+        {
+          domain: D3, difficulty: 4,
+          prompt: '"Eğer yağmur yağarsa zemin ıslanır. Zemin ıslanmamıştır." Bu iki öncülden mantıksal olarak hangi sonuç çıkar?',
+          options: ['Yağmur yağmıştır', 'Yağmur yağmamıştır', 'Hava bulutludur', 'Kesin bir şey söylenemez'],
+          correct: 1,
+          explanation: 'Modus Tollens kuralı: P → Q ve ¬Q ise zorunlu olarak ¬P (Yağmur yağmamıştır) sonucu çıkar.'
+        },
+        {
+          domain: D3, difficulty: 4,
+          prompt: 'Aksiyom : Matematik  ::  Postulat / İlke : ?',
+          options: ['İspat', 'Teori / Kuram', 'Deney', 'Sonuç'],
+          correct: 1,
+          explanation: 'Aksiyom matematiğin kanıtlanmadan kabul edilen temel dayanağıdır; ilke/postulat da bir kuramın temel dayanağıdır.'
+        }
+      ];
+
+      // --- DOMAIN 4: UZAMSAL ALGI VE ZİHİNSEL DÖNDÜRME (14 Crisp SVG Questions) ---
+      const polyL = '-18,-22 -4,-22 -4,8 18,8 18,22 -18,22';
+      const polyF = '-16,-22 18,-22 18,-10 -4,-10 -4,-2 12,-2 12,10 -4,10 -4,22 -16,22';
+      const polyZ = '-20,-18 6,-18 6,6 20,6 20,18 -6,18 -6,-6 -20,-6';
+      const polyHook = '-18,-20 16,-20 16,4 4,4 4,-8 -6,-8 -6,20 -18,20';
+
+      const domain4 = [
+        // S1 (Diff 1): 90° CW rotation of L-shape
+        {
+          domain: D4, difficulty: 1,
+          prompt: 'Aşağıdaki şekil saat yönünde 90° döndürüldüğünde hangisi elde edilir?',
+          visual: svgBox(drawPoly(polyL, 0, false, false, [-11, -15]), 110),
+          options: [
+            svgBox(drawPoly(polyL, 90, false, false, [-11, -15])),
+            svgBox(drawPoly(polyL, 270, false, false, [-11, -15])),
+            svgBox(drawPoly(polyL, 90, true, false, [-11, -15])),
+            svgBox(drawPoly(polyL, 180, false, false, [-11, -15]))
+          ],
+          correct: 0,
+          explanation: 'L şekli saat yönünde 90° döndürüldüğünde sarı noktalı uç sağ üstte yer alır ve şekil aynalanmaz.'
+        },
+        // S2 (Diff 1): Horizontal mirror of F-shape
+        {
+          domain: D4, difficulty: 1,
+          prompt: 'Verilen şeklin dikey bir aynadaki (sağ-sol) yansıması hangisidir?',
+          visual: svgBox(drawPoly(polyF, 0, false, false, [10, -16]), 110),
+          options: [
+            svgBox(drawPoly(polyF, 180, false, false, [10, -16])),
+            svgBox(drawPoly(polyF, 0, true, false, [10, -16])),
+            svgBox(drawPoly(polyF, 0, false, true, [10, -16])),
+            svgBox(drawPoly(polyF, 90, false, false, [10, -16]))
+          ],
+          correct: 1,
+          explanation: 'Dikey ayna yansımasında şeklin sağ ve sol tarafları yer değiştirir; sarı nokta sol üste geçer.'
+        },
+        // S3 (Diff 1): 180° rotation of mini grid
+        {
+          domain: D4, difficulty: 1,
+          prompt: 'Bu 3×3 desen 180° döndürüldüğünde aşağıdakilerden hangisi oluşur?',
+          visual: svgBox(drawMiniGrid([0, 1, 3]), 110),
+          options: [
+            svgBox(drawMiniGrid([2, 5, 8])),
+            svgBox(drawMiniGrid([0, 3, 6])),
+            svgBox(drawMiniGrid([5, 7, 8])),
+            svgBox(drawMiniGrid([1, 4, 7]))
+          ],
+          correct: 2,
+          explanation: 'Sol üst köşedeki L grubu (0,1,3) 180° döndürüldüğünde sağ alt köşeye (8,7,5) taşınır.'
+        },
+        // S4 (Diff 2): Find exact rotated match (not mirrored) - F shape
+        {
+          domain: D4, difficulty: 2,
+          prompt: 'Aşağıdaki seçeneklerden hangisi verilen şeklin YALNIZCA DÖNDÜRÜLMÜŞ halidir? (Aynalanmamış)',
+          visual: svgBox(drawPoly(polyF, 0, false, false, [-10, 16]), 110),
+          options: [
+            svgBox(drawPoly(polyF, 90, true, false, [-10, 16])),
+            svgBox(drawPoly(polyF, 180, true, false, [-10, 16])),
+            svgBox(drawPoly(polyF, 270, true, false, [-10, 16])),
+            svgBox(drawPoly(polyF, 270, false, false, [-10, 16]))
+          ],
+          correct: 3,
+          explanation: 'D seçeneği şeklin saat yönünde 270° (veya saat yönü tersine 90°) döndürülmüş halidir; diğer üç seçenek aynalanmıştır.'
+        },
+        // S5 (Diff 2): Vertical mirror (top-bottom) of Hook
+        {
+          domain: D4, difficulty: 2,
+          prompt: 'Verilen şeklin yatay eksene göre (üst-alt) simetriği hangisidir?',
+          visual: svgBox(drawPoly(polyHook, 0, false, false, [10, -14]), 110),
+          options: [
+            svgBox(drawPoly(polyHook, 0, false, true, [10, -14])),
+            svgBox(drawPoly(polyHook, 0, true, false, [10, -14])),
+            svgBox(drawPoly(polyHook, 180, false, false, [10, -14])),
+            svgBox(drawPoly(polyHook, 90, false, false, [10, -14]))
+          ],
+          correct: 0,
+          explanation: 'Yatay eksene göre simetride üst kısım alta, alt kısım üste geçer; sağ-sol konumu korunur.'
+        },
+        // S6 (Diff 2): 90° Counter-clockwise of mini grid
+        {
+          domain: D4, difficulty: 2,
+          prompt: 'Bu 3×3 desen saat yönünün TERSİNE 90° döndürülürse hangisi elde edilir?',
+          visual: svgBox(drawMiniGrid([0, 1, 2, 5]), 110),
+          options: [
+            svgBox(drawMiniGrid([2, 5, 8, 7])),
+            svgBox(drawMiniGrid([0, 3, 6, 1])),
+            svgBox(drawMiniGrid([6, 7, 8, 3])),
+            svgBox(drawMiniGrid([0, 3, 6, 7]))
+          ],
+          correct: 1,
+          explanation: 'Üst satır (0,1,2) saat yönü tersine 90° dönünce sol sütuna (6,3,0) geçer; sağ orta (5) ise üst ortaya (1) taşınır.'
+        },
+        // S7 (Diff 2): Paper fold logic (text + visual)
+        {
+          domain: D4, difficulty: 2,
+          prompt: 'Kare bir kağıt önce ortadan ikiye (sağdan sola), sonra tekrar ortadan ikiye (aşağıdan yukarı) katlanıyor. Katlı kağıdın tam ortasından 1 delik açılıp kağıt tamamen açıldığında kaç delik görülür?',
+          options: ['2 delik', '4 delik', '6 delik', '8 delik'],
+          correct: 1,
+          explanation: 'Kağıt iki kez ikiye katlandığında 4 katman oluşur. Ortadan açılan 1 delik her katmanı deldiği için açıldığında 4 simetrik delik görülür.'
+        },
+        // S8 (Diff 3): Exact rotated match (Z-shape with dot)
+        {
+          domain: D4, difficulty: 3,
+          prompt: 'Verilen şeklin döndürülerek elde edilebilecek (aynalanmamış) tek eşleşmesi hangisidir?',
+          visual: svgBox(drawPoly(polyZ, 0, false, false, [-13, -12]), 110),
+          options: [
+            svgBox(drawPoly(polyZ, 90, true, false, [-13, -12])),
+            svgBox(drawPoly(polyZ, 180, true, false, [-13, -12])),
+            svgBox(drawPoly(polyZ, 90, false, false, [-13, -12])),
+            svgBox(drawPoly(polyZ, 0, true, false, [-13, -12]))
+          ],
+          correct: 2,
+          explanation: 'C seçeneği şeklin saat yönünde 90° döndürülmüş halidir; diğer tüm seçenekler ayna yansıması içerir.'
+        },
+        // S9 (Diff 3): Cube net logic
+        {
+          domain: D4, difficulty: 3,
+          prompt: 'Standart bir zarın karşılıklı yüzlerindeki noktaların toplamı 7\'dir. Üst yüzünde 2, ön yüzünde 3 olan bir zar sağa doğru 90° devrilirse yeni üst yüzünde kaç olur?',
+          options: ['1', '4', '5', '6'],
+          correct: 3,
+          explanation: 'Üst=2 (Alt=5), Ön=3 (Arka=4) ise sağ ve sol yüzler 1 ve 6\'dır. Standart sağ-el zar düzeninde (1-2-3 saat yönü tersi) sol yüzde 6, sağ yüzde 1 bulunur; sağa devrilince sol yüz (6) üste gelir.'
+        },
+        // S10 (Diff 3): 135° rotation of Arrow + Dot
+        {
+          domain: D4, difficulty: 3,
+          prompt: 'Yukarı bakan ok saat yönünde 135° döndürülürse hangi yönü gösterir?',
+          visual: svgBox(drawArrow(0, C_TEAL), 100),
+          options: [
+            svgBox(drawArrow(90, C_TEAL)),
+            svgBox(drawArrow(135, C_TEAL)),
+            svgBox(drawArrow(225, C_TEAL)),
+            svgBox(drawArrow(45, C_TEAL))
+          ],
+          correct: 1,
+          explanation: '0° (yukarı) konumundan saat yönünde 135° dönüldüğünde ok sağ-alt (güneydoğu, 135°) yönünü gösterir.'
+        },
+        // S11 (Diff 3): Mirror + 90° rotation combined
+        {
+          domain: D4, difficulty: 3,
+          prompt: 'Verilen şekil önce dikey aynada yansıtılıyor, ardından saat yönünde 90° döndürülüyor. Son görünüm hangisidir?',
+          visual: svgBox(drawPoly(polyL, 0, false, false, [12, 15]), 110),
+          options: [
+            svgBox(drawPoly(polyL, 90, true, false, [12, 15])),
+            svgBox(drawPoly(polyL, 90, false, false, [12, 15])),
+            svgBox(drawPoly(polyL, 270, true, false, [12, 15])),
+            svgBox(drawPoly(polyL, 180, true, false, [12, 15]))
+          ],
+          correct: 0,
+          explanation: 'Dikey yansıma (flipX) sonrası saat yönünde 90° döndürme A seçeneğindeki konumu verir.'
+        },
+        // S12 (Diff 4): 3D Cube counting
+        {
+          domain: D4, difficulty: 4,
+          prompt: '3×3×3 boyutlarında büyük bir küpün tüm dış yüzeyleri boyanıyor ve ardından 27 adet 1×1×1 birim küpe ayrılıyor. Bu küçük küplerden kaç tanesinin TAM OLARAK 2 yüzü boyalıdır?',
+          options: ['8', '12', '6', '1'],
+          correct: 1,
+          explanation: 'Sadece 2 yüzü boyalı olanlar küpün ayrıtlarının (kenarlarının) ortasındaki küplerdir. Bir küpün 12 ayrıtı olduğundan 12 küçük küpün tam 2 yüzü boyalıdır.'
+        },
+        // S13 (Diff 4): 270° CW + Hook exact match
+        {
+          domain: D4, difficulty: 4,
+          prompt: 'Aşağıdakilerden hangisi verilen kanca şeklinin saat yönünde 270° döndürülmüş halidir?',
+          visual: svgBox(drawPoly(polyHook, 0, false, false, [-12, 14]), 110),
+          options: [
+            svgBox(drawPoly(polyHook, 90, false, false, [-12, 14])),
+            svgBox(drawPoly(polyHook, 270, true, false, [-12, 14])),
+            svgBox(drawPoly(polyHook, 270, false, false, [-12, 14])),
+            svgBox(drawPoly(polyHook, 180, false, false, [-12, 14]))
+          ],
+          correct: 2,
+          explanation: 'Saat yönünde 270° (saat yönü tersine 90°) döndürme C seçeneğini verir; B seçeneği aynalanmıştır.'
+        },
+        // S14 (Diff 4): Mini grid vertical symmetry completion
+        {
+          domain: D4, difficulty: 4,
+          prompt: 'Verilen 3×3 desenin dikey (sağ-sol) ayna görüntüsü hangisidir?',
+          visual: svgBox(drawMiniGrid([0, 3, 4, 8]), 110),
+          options: [
+            svgBox(drawMiniGrid([2, 4, 5, 6])),
+            svgBox(drawMiniGrid([0, 4, 5, 6])),
+            svgBox(drawMiniGrid([2, 3, 4, 6])),
+            svgBox(drawMiniGrid([2, 4, 5, 8]))
+          ],
+          correct: 0,
+          explanation: 'Sol sütun (0,3) sağ sütuna (2,5), orta (4) sabit kalır, sağ alt (8) sol alta (6) geçer: [2, 4, 5, 6].'
+        }
+      ];
+
+      // --- DOMAIN 5: MANTIKSAL ÇIKARIM VE ÇALIŞMA BELLEĞİ (14 Questions) ---
+      const domain5 = [
+        {
+          domain: D5, difficulty: 1,
+          prompt: 'Sıralama: Ali, Burak\'tan uzun; Cem\'den kısadır. Bu üç kişi arasında en kısa olan kimdir?',
+          options: ['Ali', 'Burak', 'Cem', 'Belirlenemez'],
+          correct: 1,
+          explanation: 'Boy sırası: Cem > Ali > Burak. Dolayısıyla en kısa olan Burak\'tır.'
+        },
+        {
+          domain: D5, difficulty: 1,
+          prompt: 'WAIS Kodlama: K=3, A=1, L=7, E=4, M=9 ise "KALEM" kelimesinin sayısal kodu nedir?',
+          options: ['31749', '31479', '37149', '13749'],
+          correct: 0,
+          explanation: 'Harfleri sırasıyla yerine koyduğumuzda K(3)-A(1)-L(7)-E(4)-M(9) = 31749 olur.'
+        },
+        {
+          domain: D5, difficulty: 1,
+          prompt: 'Çalışma Belleği (Ters Sıra): "7 - 2 - 9 - 4 - 6" sayı dizisinin sondan başa doğru okunuşu hangisidir?',
+          options: ['6 - 4 - 2 - 9 - 7', '6 - 4 - 9 - 2 - 7', '6 - 9 - 4 - 2 - 7', '4 - 6 - 9 - 2 - 7'],
+          correct: 1,
+          explanation: 'Diziyi sondan başa doğru okuduğumuzda 6 - 4 - 9 - 2 - 7 elde edilir.'
+        },
+        {
+          domain: D5, difficulty: 2,
+          prompt: 'Bir yarışta 2. sıradaki koşucuyu geçerseniz kaçıncı sıraya yerleşirsiniz?',
+          options: ['1. sıraya', '2. sıraya', '3. sıraya', 'Son sıraya'],
+          correct: 1,
+          explanation: '2. sıradaki kişiyi geçtiğinizde onun yerini alırsınız, yani 2. olursunuz.'
+        },
+        {
+          domain: D5, difficulty: 2,
+          prompt: 'Harf-Sayı Kodlama: "MASA" = 4151 ve "KASA" = 2151 ise "KAMA" kaçtır?',
+          options: ['2141', '2411', '4121', '2154'],
+          correct: 0,
+          explanation: 'M=4, A=1, S=5, K=2. Bu durumda KAMA = 2-1-4-1 = 2141 olur.'
+        },
+        {
+          domain: D5, difficulty: 2,
+          prompt: 'Çalışma Belleği: "K - 8 - B - 3 - T - 5" dizisindeki SAYILARI küçükten büyüğe, ardından HARFLERİ alfabetik sırayla yazdığımızda hangisi oluşur?',
+          options: ['3-5-8-B-K-T', '3-8-5-B-K-T', '3-5-8-B-T-K', '8-5-3-B-K-T'],
+          correct: 0,
+          explanation: 'Sayılar küçükten büyüğe: 3-5-8. Harfler alfabetik: B-K-T. Sonuç: 3-5-8-B-K-T.'
+        },
+        {
+          domain: D5, difficulty: 2,
+          prompt: 'Bugün günlerden Çarşamba ise, 16 gün sonra haftanın hangi günü olur?',
+          options: ['Perşembe', 'Cuma', 'Cumartesi', 'Pazar'],
+          correct: 1,
+          explanation: '16 mod 7 = 2. Çarşamba\'dan 2 gün sonrası Cuma\'dır.'
+        },
+        {
+          domain: D5, difficulty: 3,
+          prompt: 'Doğrucu / Yalancı: A diyor ki: "B yalan söylüyor." B diyor ki: "A ve ben ikimiz de yalan söylüyoruz." Bu durumda kim doğruyu söylüyor?',
+          options: ['Yalnızca A', 'Yalnızca B', 'İkisi de doğru söylüyor', 'İkisi de yalan söylüyor'],
+          correct: 0,
+          explanation: 'B doğru söylüyor olamaz (kendisinin yalan söylediğini iddia edemez). Dolayısıyla B yalancıdır; B\'nin yalan söylediğini söyleyen A ise doğruyu söylemektedir.'
+        },
+        {
+          domain: D5, difficulty: 3,
+          prompt: '5 arkadaş (A, B, C, D, E) yan yana oturuyor. A en solda değil, B tam ortada, C ile D yan yana ve E en sağda. A hangi koltukta (1\'den 5\'e) oturuyor olabilir?',
+          options: ['1. koltuk', '2. koltuk', '3. koltuk', '4. koltuk'],
+          correct: 3,
+          explanation: 'B=3, E=5. C ve D yan yana olacağından tek boş bitişik ikili 1 ve 2\'dir (C-D veya D-C). Bu durumda A kesinlikle 4. koltukta oturur.'
+        },
+        {
+          domain: D5, difficulty: 3,
+          prompt: 'Sembol İşlemi: ▲ + ▲ = 10, ▲ × ■ = 20, ■ + ● = 9 ise ● × ▲ kaçtır?',
+          options: ['20', '25', '30', '35'],
+          correct: 1,
+          explanation: '▲ = 5, ■ = 4, ● = 5 bulunur. ● × ▲ = 5 × 5 = 25.'
+        },
+        {
+          domain: D5, difficulty: 3,
+          prompt: 'Çalışma Belleği (Çift Kural): "4 - 7 - 2 - 9 - 5" dizisinde tek sayılara 1 ekleyip çift sayılardan 1 çıkarırsak yeni dizi hangisi olur?',
+          options: ['3 - 8 - 1 - 10 - 6', '5 - 6 - 3 - 8 - 4', '3 - 8 - 3 - 10 - 6', '3 - 6 - 1 - 10 - 6'],
+          correct: 0,
+          explanation: '4(çift)→3, 7(tek)→8, 2(çift)→1, 9(tek)→10, 5(tek)→6. Sonuç: 3 - 8 - 1 - 10 - 6.'
+        },
+        {
+          domain: D5, difficulty: 4,
+          prompt: 'Üç kutudan (Altın, Gümüş, Bronz) yalnızca birinde ödül vardır. Kutulardaki notların YALNIZCA BİRİ doğrudur:\n• Altın: "Ödül burada."\n• Gümüş: "Ödül burada değil."\n• Bronz: "Ödül Altın kutuda değil."\nÖdül hangi kutudadır?',
+          options: ['Altın', 'Gümüş', 'Bronz', 'Belirlenemez'],
+          correct: 1,
+          explanation: 'Ödül Gümüş kutuda olursa: Altın(Yanlış), Gümüş(Yanlış), Bronz(Doğru) → tam olarak 1 doğru sağlanır. Diğer durumlarda 2 doğru çıkar.'
+        },
+        {
+          domain: D5, difficulty: 4,
+          prompt: 'Tümdengelim: "Hiçbir A, B değildir. Tüm C\'ler B\'dir." ifadelerinden kesin olarak hangisi çıkar?',
+          options: ['Bazı A\'lar C\'dir', 'Hiçbir C, A değildir', 'Tüm B\'ler C\'dir', 'Bazı C\'ler A değildir ama bazıları olabilir'],
+          correct: 1,
+          explanation: 'A ile B tamamen ayrık kümelerdir. C kümesi B\'nin alt kümesi olduğundan C ile A da tamamen ayrıktır (Hiçbir C, A değildir).'
+        },
+        {
+          domain: D5, difficulty: 4,
+          prompt: 'Çalışma Belleği & Kodlama: Bir şifrede her harf alfabede (29 harfli Türk alfabesi) kendisinden 2 sonraki harfle değiştiriliyor (A→C, B→Ç). Buna göre "BABA" kelimesi nasıl şifrelenir?',
+          options: ['ÇCÇC', 'DCDC', 'ÇBÇB', 'CÇCÇ'],
+          correct: 0,
+          explanation: 'Türk alfabesi: A, B, C, Ç, D... A(+2)→C, B(+2)→Ç. Dolayısıyla BABA → ÇCÇC olur.'
+        }
+      ];
+
+      // Interleave the 5 domains smoothly sorted by difficulty (1 -> 2 -> 3 -> 4)
+      const all = [];
+      for (let i = 0; i < 14; i++) {
+        all.push(domain1[i], domain2[i], domain3[i], domain4[i], domain5[i]);
+      }
+      // Sort stably by difficulty so user progresses Easy -> Medium -> Hard -> Expert
+      all.sort((a, b) => a.difficulty - b.difficulty);
+      return all.map((q, idx) => ({ ...q, id: idx + 1 }));
+    }
+
+    const QUESTIONS = buildQuestionBank();
+    const DOMAINS = ['Görsel Matris', 'Sayısal Mantık', 'Sözel Kavrama', 'Uzamsal Algı', 'Mantık & Bellek'];
+    const STORAGE_KEY = 'ld_iqtest_session_v1';
+
+    /* =========================================================================
+       3. APPLICATION STATE
+       ========================================================================= */
+    let state = {
+      view: 'welcome', // welcome | exam | results | review
+      userName: '',
+      userAge: 20,
+      currentIndex: 0,
+      answers: {}, // { [questionId]: optionIndex }
+      flagged: {}, // { [questionId]: true }
+      elapsedSeconds: 0,
+      timerInterval: null,
+      lastResult: null,
+      reviewFilter: 'all'
+    };
+
+    /* =========================================================================
+       4. DOM REFERENCES
+       ========================================================================= */
+    const $ = (id) => document.getElementById(id);
+    const welcomeScreen = $('welcomeScreen');
+    const examScreen = $('examScreen');
+    const resultsScreen = $('resultsScreen');
+    const reviewScreen = $('reviewScreen');
+    const examHeaderControls = $('examHeaderControls');
+
+    /* =========================================================================
+       5. THEME MANAGEMENT
+       ========================================================================= */
+    function initTheme() {
+      const saved = localStorage.getItem('ld_iqtest_theme');
+      if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    }
+    $('themeToggleBtn').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('ld_iqtest_theme', isDark ? 'dark' : 'light');
+    });
+
+    /* =========================================================================
+       6. STORAGE & SESSION MANAGEMENT
+       ========================================================================= */
+    function saveSession() {
+      try {
+        const payload = {
+          userName: state.userName,
+          userAge: state.userAge,
+          currentIndex: state.currentIndex,
+          answers: state.answers,
+          flagged: state.flagged,
+          elapsedSeconds: state.elapsedSeconds,
+          inProgress: state.view === 'exam'
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      } catch (e) { /* ignore storage quota errors */ }
+    }
+
+    function loadSession() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function clearSession() {
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    }
+
+    function checkResumeAvailability() {
+      const saved = loadSession();
+      if (saved && saved.inProgress && Object.keys(saved.answers || {}).length > 0) {
+        $('resumeTestBtn').classList.remove('hidden');
+        $('resumeTestBtn').innerHTML = `<span>Kaldığın Yerden Devam Et (${Object.keys(saved.answers).length}/70)</span>`;
+      } else {
+        $('resumeTestBtn').classList.add('hidden');
+      }
+    }
+
+    /* =========================================================================
+       7. VIEW SWITCHER & TIMER
+       ========================================================================= */
+    function showView(viewName) {
+      state.view = viewName;
+      welcomeScreen.classList.toggle('hidden', viewName !== 'welcome');
+      examScreen.classList.toggle('hidden', viewName !== 'exam');
+      resultsScreen.classList.toggle('hidden', viewName !== 'results');
+      reviewScreen.classList.toggle('hidden', viewName !== 'review');
+      examHeaderControls.classList.toggle('hidden', viewName !== 'exam');
+
+      if (viewName === 'exam') {
+        startTimer();
+      } else {
+        stopTimer();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function startTimer() {
+      stopTimer();
+      $('timerDisplay').textContent = formatTime(state.elapsedSeconds);
+      state.timerInterval = setInterval(() => {
+        state.elapsedSeconds++;
+        $('timerDisplay').textContent = formatTime(state.elapsedSeconds);
+        if (state.elapsedSeconds % 5 === 0) saveSession();
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+    }
+
+    /* =========================================================================
+       8. EXAM RENDERING & INTERACTION
+       ========================================================================= */
+    const DIFF_LABELS = { 1: 'Seviye 1 · Temel', 2: 'Seviye 2 · Orta', 3: 'Seviye 3 · İleri', 4: 'Seviye 4 · Uzman' };
+    const LETTERS = ['A', 'B', 'C', 'D'];
+
+    function renderQuestion() {
+      const q = QUESTIONS[state.currentIndex];
+      const total = QUESTIONS.length;
+      const answeredCount = Object.keys(state.answers).length;
+
+      $('headerProgressText').textContent = `${state.currentIndex + 1} / ${total}`;
+      $('examProgressBar').style.width = `${((state.currentIndex + 1) / total) * 100}%`;
+      $('qDomainBadge').textContent = q.domain;
+      $('qDiffBadge').textContent = DIFF_LABELS[q.difficulty];
+      $('answeredCountLabel').textContent = `${answeredCount} / ${total} yanıtlandı`;
+
+      // Flag button state
+      const isFlagged = !!state.flagged[q.id];
+      $('flagBtnText').textContent = isFlagged ? 'İşaretlendi' : 'İşaretle';
+      $('flagQuestionBtn').classList.toggle('text-amber-600', isFlagged);
+      $('flagQuestionBtn').classList.toggle('bg-amber-50', isFlagged);
+      $('flagQuestionBtn').classList.toggle('dark:bg-amber-900/30', isFlagged);
+
+      // Prompt (preserve line breaks cleanly)
+      $('qPromptText').innerHTML = `<span class="text-brand-600 dark:text-emerald-400 font-bold mr-1.5">${state.currentIndex + 1}.</span>` + q.prompt.replace(/\n/g, '<br/>');
+
+      // Visual
+      const visEl = $('qVisualContainer');
+      if (q.visual) {
+        visEl.innerHTML = q.visual;
+        visEl.classList.remove('hidden');
+      } else {
+        visEl.innerHTML = '';
+        visEl.classList.add('hidden');
+      }
+
+      // Options
+      const optsGrid = $('qOptionsGrid');
+      optsGrid.innerHTML = '';
+      const selectedIdx = state.answers[q.id];
+
+      q.options.forEach((opt, idx) => {
+        const isSvg = typeof opt === 'string' && opt.trim().startsWith('<svg');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `option-card text-left rounded-2xl border border-slate-200/90 dark:border-slate-700/80 bg-white/80 dark:bg-slate-900/60 p-4 flex items-center gap-3.5 cursor-pointer ${selectedIdx === idx ? 'selected' : ''}`;
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-xl shrink-0 flex items-center justify-center text-xs font-bold ${selectedIdx === idx ? 'bg-brand-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${LETTERS[idx]}</span>
+          <div class="flex-1 ${isSvg ? 'flex justify-center' : 'text-sm sm:text-base font-medium text-slate-800 dark:text-slate-100'}">${opt}</div>
+        `;
+        btn.addEventListener('click', () => {
+          state.answers[q.id] = idx;
+          saveSession();
+          renderQuestion();
+        });
+        optsGrid.appendChild(btn);
+      });
+
+      // Nav buttons
+      $('prevQBtn').disabled = state.currentIndex === 0;
+      $('nextQBtnText').textContent = state.currentIndex === total - 1 ? 'Testi Bitir' : 'Sonraki';
+    }
+
+    $('prevQBtn').addEventListener('click', () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        saveSession();
+        renderQuestion();
+      }
+    });
+
+    $('nextQBtn').addEventListener('click', () => {
+      if (state.currentIndex < QUESTIONS.length - 1) {
+        state.currentIndex++;
+        saveSession();
+        renderQuestion();
+      } else {
+        openFinishConfirm();
+      }
+    });
+
+    $('flagQuestionBtn').addEventListener('click', () => {
+      const q = QUESTIONS[state.currentIndex];
+      if (state.flagged[q.id]) delete state.flagged[q.id];
+      else state.flagged[q.id] = true;
+      saveSession();
+      renderQuestion();
+    });
+
+    // Navigator Modal
+    function openNavModal() {
+      const grid = $('navGrid');
+      grid.innerHTML = '';
+      QUESTIONS.forEach((q, idx) => {
+        const answered = state.answers[q.id] !== undefined;
+        const flagged = !!state.flagged[q.id];
+        const isCurrent = idx === state.currentIndex;
+
+        let cls = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+        if (flagged) cls = 'bg-amber-400 text-slate-900 font-bold';
+        else if (answered) cls = 'bg-brand-600 text-white font-semibold';
+
+        const b = document.createElement('button');
+        b.className = `h-9 rounded-xl text-xs transition hover:opacity-85 ${cls} ${isCurrent ? 'ring-2 ring-offset-2 ring-brand-500 dark:ring-offset-slate-900' : ''}`;
+        b.textContent = idx + 1;
+        b.addEventListener('click', () => {
+          state.currentIndex = idx;
+          $('navModal').classList.add('hidden');
+          renderQuestion();
+        });
+        grid.appendChild(b);
+      });
+      $('navModal').classList.remove('hidden');
+    }
+
+    $('openNavModalBtn').addEventListener('click', openNavModal);
+    $('closeNavModalBtn').addEventListener('click', () => $('navModal').classList.add('hidden'));
+    $('navModal').addEventListener('click', (e) => { if (e.target === $('navModal')) $('navModal').classList.add('hidden'); });
+
+    // Confirm Finish Modal
+    function openFinishConfirm() {
+      const answered = Object.keys(state.answers).length;
+      const empty = QUESTIONS.length - answered;
+      $('confirmModalBody').textContent = empty > 0
+        ? `Şu ana kadar ${answered}/70 soruyu yanıtladınız (${empty} soru boş). Mevcut yanıtlarınızla IQ sonucunuzu şimdi hesaplamak istiyor musunuz?`
+        : `Tüm 70 soruyu yanıtladınız! Bilişsel değerlendirme raporunuzu şimdi oluşturmak istiyor musunuz?`;
+      $('confirmModal').classList.remove('hidden');
+    }
+
+    $('finishEarlyBtn').addEventListener('click', openFinishConfirm);
+    $('cancelConfirmBtn').addEventListener('click', () => $('confirmModal').classList.add('hidden'));
+    $('acceptConfirmBtn').addEventListener('click', () => {
+      $('confirmModal').classList.add('hidden');
+      finishAndCalculate();
+    });
+
+    /* =========================================================================
+       9. PSYCHOMETRIC SCORING ENGINE (NORMAL CDF, BELL CURVE, RADAR)
+       ========================================================================= */
+
+    // Standard Normal CDF Phi(z) — Abramowitz & Stegun 7.1.26
+    function normalCDF(z) {
+      const t = 1 / (1 + 0.2316419 * Math.abs(z));
+      const d = 0.3989422804014327 * Math.exp(-z * z / 2);
+      const prob = d * t * (0.31938153 + t * (-0.356563782 + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429))));
+      return z >= 0 ? 1 - prob : prob;
+    }
+
+    function getClassification(iq) {
+      if (iq >= 130) return 'Çok Üstün';
+      if (iq >= 120) return 'Üstün';
+      if (iq >= 110) return 'Yüksek Ortalama';
+      if (iq >= 90) return 'Ortalama';
+      if (iq >= 80) return 'Düşük Ortalama';
+      return 'Sınır';
+    }
+
+    function finishAndCalculate() {
+      stopTimer();
+      clearSession();
+
+      let totalCorrect = 0;
+      let earnedWeight = 0;
+      let maxWeight = 0;
+      const domainStats = {};
+      DOMAINS.forEach(d => domainStats[d] = { correct: 0, total: 0 });
+
+      QUESTIONS.forEach(q => {
+        maxWeight += q.difficulty;
+        domainStats[q.domain].total++;
+        if (state.answers[q.id] === q.correct) {
+          totalCorrect++;
+          earnedWeight += q.difficulty;
+          domainStats[q.domain].correct++;
+        }
+      });
+
+      const weightedRatio = earnedWeight / maxWeight; // 0.0 to 1.0
+      const answeredCount = Math.max(1, Object.keys(state.answers).length);
+      const avgSec = Math.round(state.elapsedSeconds / answeredCount);
+
+      // Map weightedRatio onto realistic clinical IQ scale (Mean=100, SD=15, Range 70..145)
+      // 0.00 -> 70, 0.45 -> 100, 0.65 -> 115, 0.85 -> 130, 1.00 -> 145
+      let rawIq;
+      if (weightedRatio <= 0.45) {
+        rawIq = 70 + (weightedRatio / 0.45) * 30;
+      } else {
+        rawIq = 100 + ((weightedRatio - 0.45) / 0.55) * 45;
+      }
+
+      // Gentle processing speed calibration when accuracy is genuinely strong
+      const accuracyRatio = totalCorrect / QUESTIONS.length;
+      if (accuracyRatio >= 0.60 && avgSec >= 6 && avgSec <= 20) {
+        rawIq += 2;
+      } else if (accuracyRatio >= 0.75 && avgSec > 20 && avgSec <= 30) {
+        rawIq += 1;
+      }
+
+      const iq = Math.max(70, Math.min(145, Math.round(rawIq)));
+      const z = (iq - 100) / 15;
+      const cdfVal = normalCDF(z);
+      const percentile = Math.min(99.9, Math.max(1, Math.round(cdfVal * 100)));
+      const rarityDenom = Math.max(1, Math.round(1 / Math.max(0.001, 1 - cdfVal)));
+      const classification = getClassification(iq);
+
+      // Cognitive / Brain Age relative to user age
+      const baseAge = Math.max(10, Math.min(90, parseInt(state.userAge, 10) || 20));
+      let brainAge, brainAgeDesc;
+      if (iq >= 115) {
+        brainAge = baseAge + Math.min(8, Math.round((iq - 100) / 5));
+        brainAgeDesc = 'beyniniz akranlarınızın çoğundan daha olgun ve hızlı';
+      } else if (iq >= 100) {
+        brainAge = baseAge + Math.round((iq - 100) / 7);
+        brainAgeDesc = 'bilişsel olgunluğunuz yaş grubunuzun üzerinde';
+      } else {
+        brainAge = Math.max(12, baseAge - Math.round((100 - iq) / 6));
+        brainAgeDesc = 'düzenli zihinsel egzersizle hızla gelişebilir';
+      }
+
+      state.lastResult = {
+        iq, classification, percentile, rarityDenom,
+        brainAge, brainAgeDesc, totalCorrect,
+        elapsedSeconds: state.elapsedSeconds, avgSec, domainStats
+      };
+
+      renderResults(state.lastResult);
+      showView('results');
+    }
+
+    function renderResults(res) {
+      if (state.userName.trim()) {
+        $('resUserGreeting').textContent = `${state.userName.trim()} için Bilişsel Değerlendirme Raporu`;
+        $('resUserGreeting').classList.remove('hidden');
+      } else {
+        $('resUserGreeting').classList.add('hidden');
+      }
+
+      $('resIqScore').textContent = res.iq;
+      $('resClassification').textContent = res.classification;
+      $('resPercentileText').textContent = `%${res.percentile} · ${res.rarityDenom} kişiden 1'i kadar nadir`;
+      $('resBrainAgeText').innerHTML = `Beyin yaşı: <strong class="text-slate-900 dark:text-white">${res.brainAge}</strong> · ${res.brainAgeDesc}`;
+      $('resAccuracyTimeText').innerHTML = `${formatTime(res.elapsedSeconds)} içinde <strong class="text-slate-900 dark:text-white">${res.totalCorrect}/70</strong> soruyu doğru yanıtladınız`;
+      $('resAvgSpeedText').textContent = `Soru başı ort. ${res.avgSec} sn`;
+
+      renderBellCurveSVG(res.iq);
+      renderRadarChartSVG(res.domainStats);
+      renderDomainBars(res.domainStats);
+    }
+
+    function renderBellCurveSVG(iq) {
+      const W = 440, H = 160;
+      const padX = 24, baseY = 128, peakH = 102;
+      const minIQ = 55, maxIQ = 145;
+
+      const xForIQ = (val) => padX + ((val - minIQ) / (maxIQ - minIQ)) * (W - 2 * padX);
+      const yForIQ = (val) => {
+        const z = (val - 100) / 15;
+        return baseY - peakH * Math.exp(-0.5 * z * z);
+      };
+
+      let pathD = `M ${xForIQ(minIQ)} ${baseY}`;
+      for (let v = minIQ; v <= maxIQ; v += 1) {
+        pathD += ` L ${xForIQ(v).toFixed(1)} ${yForIQ(v).toFixed(1)}`;
+      }
+      const areaD = `${pathD} L ${xForIQ(maxIQ)} ${baseY} Z`;
+
+      const clampedIQ = Math.max(minIQ + 2, Math.min(maxIQ - 2, iq));
+      const mx = xForIQ(clampedIQ);
+      const my = yForIQ(clampedIQ);
+
+      const ticks = [70, 85, 100, 115, 130, 145].map(t => {
+        const tx = xForIQ(t);
+        return `
+          <line x1="${tx}" y1="${baseY}" x2="${tx}" y2="${baseY + 5}" stroke="#94a3b8" stroke-width="1.2"/>
+          <text x="${tx}" y="${baseY + 20}" text-anchor="middle" font-size="11" fill="#64748b" font-family="Plus Jakarta Sans, sans-serif">${t}</text>
+        `;
+      }).join('');
+
+      $('bellCurveContainer').innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bellGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1b7a68" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#1b7a68" stop-opacity="0.02"/>
+            </linearGradient>
+          </defs>
+          <path d="${areaD}" fill="url(#bellGrad)"/>
+          <path d="${pathD}" fill="none" stroke="#1b7a68" stroke-width="2.8" stroke-linecap="round"/>
+          <line x1="${padX}" y1="${baseY}" x2="${W - padX}" y2="${baseY}" stroke="#cbd5e1" stroke-width="1"/>
+          ${ticks}
+          <!-- User IQ Marker Pin -->
+          <line x1="${mx}" y1="${my}" x2="${mx}" y2="${baseY}" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="3 2"/>
+          <circle cx="${mx}" cy="${my}" r="7.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2.5"/>
+        </svg>
+      `;
+    }
+
+    function renderRadarChartSVG(domainStats) {
+      const size = 280, cx = 140, cy = 140, R = 92;
+      const n = DOMAINS.length;
+      const angle = (i) => -Math.PI / 2 + (i * 2 * Math.PI) / n;
+
+      // Concentric web rings
+      let rings = '';
+      [0.25, 0.5, 0.75, 1].forEach(lvl => {
+        const pts = DOMAINS.map((_, i) => `${(cx + R * lvl * Math.cos(angle(i))).toFixed(1)},${(cy + R * lvl * Math.sin(angle(i))).toFixed(1)}`).join(' ');
+        rings += `<polygon points="${pts}" fill="none" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="1"/>`;
+      });
+
+      // Axes + labels
+      let axes = '';
+      const shortLabels = ['Görsel', 'Sayısal', 'Sözel', 'Uzamsal', 'Mantık'];
+      DOMAINS.forEach((_, i) => {
+        const x2 = cx + R * Math.cos(angle(i));
+        const y2 = cy + R * Math.sin(angle(i));
+        const lx = cx + (R + 24) * Math.cos(angle(i));
+        const ly = cy + (R + 20) * Math.sin(angle(i)) + 4;
+        axes += `<line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#cbd5e1" stroke-opacity="0.6" stroke-width="1"/>`;
+        axes += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569" font-family="Plus Jakarta Sans, sans-serif">${shortLabels[i]}</text>`;
+      });
+
+      // Data polygon
+      const dataPts = DOMAINS.map((d, i) => {
+        const ratio = Math.max(0.1, domainStats[d].correct / domainStats[d].total);
+        return `${(cx + R * ratio * Math.cos(angle(i))).toFixed(1)},${(cy + R * ratio * Math.sin(angle(i))).toFixed(1)}`;
+      }).join(' ');
+
+      const dots = DOMAINS.map((d, i) => {
+        const ratio = Math.max(0.1, domainStats[d].correct / domainStats[d].total);
+        const px = cx + R * ratio * Math.cos(angle(i));
+        const py = cy + R * ratio * Math.sin(angle(i));
+        return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.5" fill="#1b7a68" stroke="#fff" stroke-width="1.5"/>`;
+      }).join('');
+
+      $('radarChartContainer').innerHTML = `
+        <svg viewBox="0 0 ${size} ${size}" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+          ${rings}
+          ${axes}
+          <polygon points="${dataPts}" fill="rgba(27,122,104,0.22)" stroke="#1b7a68" stroke-width="2.5" stroke-linejoin="round"/>
+          ${dots}
+        </svg>
+      `;
+    }
+
+    function renderDomainBars(domainStats) {
+      const container = $('domainBarsContainer');
+      container.innerHTML = '';
+      DOMAINS.forEach(d => {
+        const st = domainStats[d];
+        const pct = Math.round((st.correct / st.total) * 100);
+        const level = pct >= 85 ? 'Çok Güçlü' : pct >= 65 ? 'Güçlü' : pct >= 45 ? 'Ortalama' : 'Gelişebilir';
+        const row = document.createElement('div');
+        row.className = 'space-y-1.5';
+        row.innerHTML = `
+          <div class="flex items-center justify-between text-xs sm:text-sm">
+            <span class="font-semibold text-slate-800 dark:text-slate-100">${d}</span>
+            <span class="text-slate-500 dark:text-slate-400 font-medium">${st.correct}/${st.total} <strong class="text-brand-600 dark:text-emerald-400 ml-1">%${pct}</strong> · ${level}</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-slate-200/80 dark:bg-slate-800 overflow-hidden">
+            <div class="h-full rounded-full bg-gradient-to-r from-brand-500 to-emerald-400 transition-all duration-500" style="width: ${pct}%"></div>
+          </div>
+        `;
+        container.appendChild(row);
+      });
+    }
+
+    /* =========================================================================
+       10. SHAREABLE PNG RESULT CARD GENERATOR (HTML5 CANVAS)
+       ========================================================================= */
+    $('downloadPngBtn').addEventListener('click', () => {
+      if (!state.lastResult) return;
+      const res = state.lastResult;
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 1350;
+      const ctx = canvas.getContext('2d');
+
+      // Soft misty background
+      ctx.fillStyle = '#f6f8fa';
+      ctx.fillRect(0, 0, 1080, 1350);
+
+      // Subtle top ambient circle
+      const gradBg = ctx.createRadialGradient(540, 180, 40, 540, 180, 520);
+      gradBg.addColorStop(0, 'rgba(27, 122, 104, 0.10)');
+      gradBg.addColorStop(1, 'rgba(246, 248, 250, 0)');
+      ctx.fillStyle = gradBg;
+      ctx.fillRect(0, 0, 1080, 700);
+
+      // Main white rounded card
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath();
+      ctx.roundRect(70, 70, 940, 1210, 44);
+      ctx.fill();
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Brand header
+      ctx.fillStyle = '#1b7a68';
+      ctx.font = '700 34px "Plus Jakarta Sans", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('LD IQtest', 540, 155);
+
+      if (state.userName.trim()) {
+        ctx.fillStyle = '#64748b';
+        ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(state.userName.trim(), 540, 198);
+      }
+
+      // Header label
+      ctx.fillStyle = '#64748b';
+      ctx.font = '700 26px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText("TAHMİNİ IQ'NUZ", 540, 270);
+
+      // Big IQ Score
+      ctx.fillStyle = '#0f2f2c';
+      ctx.font = '700 175px "Fraunces", Georgia, serif';
+      ctx.fillText(String(res.iq), 540, 440);
+
+      // Classification
+      ctx.fillStyle = '#1b7a68';
+      ctx.font = '600 52px "Fraunces", Georgia, serif';
+      ctx.fillText(res.classification, 540, 515);
+
+      // Percentile & Rarity
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 27px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Puanınızın geride bıraktığı kişilerin oranı:', 540, 585);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 30px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(`%${res.percentile} · ${res.rarityDenom} kişiden 1'i kadar nadir`, 540, 628);
+
+      // Brain Age
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 26px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(`Beyin yaşı: ${res.brainAge} · ${res.brainAgeDesc}`, 540, 682);
+
+      // Bell Curve on Canvas
+      const bx0 = 180, bx1 = 900, byBase = 870, bPeak = 135;
+      const xIQ = (v) => bx0 + ((v - 55) / 90) * (bx1 - bx0);
+      const yIQ = (v) => {
+        const z = (v - 100) / 15;
+        return byBase - bPeak * Math.exp(-0.5 * z * z);
+      };
+
+      const fillG = ctx.createLinearGradient(0, byBase - bPeak, 0, byBase);
+      fillG.addColorStop(0, 'rgba(27, 122, 104, 0.25)');
+      fillG.addColorStop(1, 'rgba(27, 122, 104, 0.02)');
+      ctx.beginPath();
+      ctx.moveTo(xIQ(55), byBase);
+      for (let v = 55; v <= 145; v++) ctx.lineTo(xIQ(v), yIQ(v));
+      ctx.lineTo(xIQ(145), byBase);
+      ctx.closePath();
+      ctx.fillStyle = fillG;
+      ctx.fill();
+
+      ctx.beginPath();
+      for (let v = 55; v <= 145; v++) {
+        if (v === 55) ctx.moveTo(xIQ(v), yIQ(v));
+        else ctx.lineTo(xIQ(v), yIQ(v));
+      }
+      ctx.strokeStyle = '#1b7a68';
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      // Marker pin
+      const mx = xIQ(Math.max(57, Math.min(143, res.iq)));
+      const my = yIQ(Math.max(57, Math.min(143, res.iq)));
+      ctx.beginPath();
+      ctx.moveTo(mx, my);
+      ctx.lineTo(mx, byBase);
+      ctx.strokeStyle = '#f59e0b';
+      ctx.lineWidth = 4;
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(mx, my, 13, 0, Math.PI * 2);
+      ctx.fillStyle = '#f59e0b';
+      ctx.fill();
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 4;
+      ctx.stroke();
+
+      // Domain Breakdown Bars
+      let startY = 945;
+      ctx.textAlign = 'left';
+      DOMAINS.forEach((d) => {
+        const st = res.domainStats[d];
+        const pct = Math.round((st.correct / st.total) * 100);
+        ctx.fillStyle = '#1e293b';
+        ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(d, 160, startY);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#1b7a68';
+        ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(`${st.correct}/${st.total} (%${pct})`, 920, startY);
+        ctx.textAlign = 'left';
+
+        ctx.fillStyle = '#e2e8f0';
+        ctx.beginPath();
+        ctx.roundRect(160, startY + 10, 760, 14, 7);
+        ctx.fill();
+
+        ctx.fillStyle = '#1b7a68';
+        ctx.beginPath();
+        ctx.roundRect(160, startY + 10, Math.max(14, (760 * pct) / 100), 14, 7);
+        ctx.fill();
+
+        startY += 54;
+      });
+
+      // Footer Summary
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#64748b';
+      ctx.font = '500 24px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(`${formatTime(res.elapsedSeconds)} içinde ${res.totalCorrect}/70 doğru · Soru başı ort. ${res.avgSec} sn`, 540, 1235);
+
+      const link = document.createElement('a');
+      link.download = `LD-IQtest-Sonuc-${res.iq}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    });
+
+    /* =========================================================================
+       11. ANSWER & EXPLANATION REVIEW
+       ========================================================================= */
+    function renderReviewList() {
+      const container = $('reviewListContainer');
+      container.innerHTML = '';
+
+      QUESTIONS.forEach((q, idx) => {
+        const userAns = state.answers[q.id];
+        const isCorrect = userAns === q.correct;
+        const isEmpty = userAns === undefined;
+
+        if (state.reviewFilter === 'correct' && !isCorrect) return;
+        if (state.reviewFilter === 'wrong' && (isCorrect || isEmpty)) return;
+        if (state.reviewFilter === 'empty' && !isEmpty) return;
+
+        const statusBadge = isCorrect
+          ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">Doğru</span>'
+          : isEmpty
+            ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300">Boş</span>'
+            : '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300">Yanlış</span>';
+
+        const card = document.createElement('div');
+        card.className = 'glass-card rounded-2xl p-5 shadow-soft space-y-3';
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-sm text-brand-600 dark:text-emerald-400">Soru ${idx + 1}</span>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${q.domain}</span>
+            </div>
+            ${statusBadge}
+          </div>
+          <p class="text-sm font-medium text-slate-800 dark:text-slate-100">${q.prompt.replace(/\n/g, '<br/>')}</p>
+          <div class="flex flex-wrap gap-4 text-xs pt-1">
+            <span class="text-slate-500 dark:text-slate-400">Sizin Cevabınız: <strong class="text-slate-900 dark:text-white">${isEmpty ? 'Boş' : LETTERS[userAns]}</strong></span>
+            <span class="text-slate-500 dark:text-slate-400">Doğru Cevap: <strong class="text-emerald-600 dark:text-emerald-400">${LETTERS[q.correct]}</strong></span>
+          </div>
+          <div class="rounded-xl bg-brand-50/70 dark:bg-brand-900/25 border border-brand-100 dark:border-brand-800/50 p-3 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+            <strong>Açıklama:</strong> ${q.explanation}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+
+      if (!container.children.length) {
+        container.innerHTML = '<div class="glass-card rounded-2xl p-8 text-center text-sm text-slate-500">Bu filtreye uygun soru bulunamadı.</div>';
+      }
+    }
+
+    $('openReviewBtn').addEventListener('click', () => {
+      state.reviewFilter = 'all';
+      renderReviewList();
+      showView('review');
+    });
+    $('backToResultsBtn').addEventListener('click', () => showView('results'));
+
+    document.querySelectorAll('.review-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.reviewFilter = btn.dataset.filter;
+        document.querySelectorAll('.review-filter-btn').forEach(b => {
+          const active = b.dataset.filter === state.reviewFilter;
+          b.className = `review-filter-btn px-3 py-1.5 rounded-full text-xs font-semibold ${active ? 'bg-brand-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`;
+        });
+        renderReviewList();
+      });
+    });
+
+    /* =========================================================================
+       12. START / RESUME / RESTART HANDLERS
+       ========================================================================= */
+    $('startNewTestBtn').addEventListener('click', () => {
+      state.userName = $('userNameInput').value || '';
+      state.userAge = parseInt($('userAgeInput').value, 10) || 20;
+      state.currentIndex = 0;
+      state.answers = {};
+      state.flagged = {};
+      state.elapsedSeconds = 0;
+      saveSession();
+      showView('exam');
+      renderQuestion();
+    });
+
+    $('resumeTestBtn').addEventListener('click', () => {
+      const saved = loadSession();
+      if (!saved) return;
+      state.userName = saved.userName || '';
+      state.userAge = saved.userAge || 20;
+      state.currentIndex = saved.currentIndex || 0;
+      state.answers = saved.answers || {};
+      state.flagged = saved.flagged || {};
+      state.elapsedSeconds = saved.elapsedSeconds || 0;
+      showView('exam');
+      renderQuestion();
+    });
+
+    $('restartTestBtn').addEventListener('click', () => {
+      clearSession();
+      checkResumeAvailability();
+      showView('welcome');
+    });
+
+    $('brandHomeBtn').addEventListener('click', () => {
+      if (state.view === 'exam') {
+        saveSession();
+        checkResumeAvailability();
+      }
+      showView('welcome');
+    });
+
+    // Keyboard shortcuts during exam (ArrowLeft / ArrowRight)
+    document.addEventListener('keydown', (e) => {
+      if (state.view !== 'exam') return;
+      if (!$('navModal').classList.contains('hidden') || !$('confirmModal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight' && state.currentIndex < QUESTIONS.length - 1) {
+        state.currentIndex++;
+        renderQuestion();
+      } else if (e.key === 'ArrowLeft' && state.currentIndex > 0) {
+        state.currentIndex--;
+        renderQuestion();
+      }
+    });
+
+    // Boot
+    initTheme();
+    checkResumeAvailability();
+  })();
+  </script>
+</body>
+</html>
